@@ -1,0 +1,71 @@
+[
+  {
+    "id": "pro-assinatura-anual",
+    "title": "Portal PRO — Acesso Completo",
+    "type": "pro_plan",
+    "categoryId": "nbr-5410",
+    "price": 49.9,
+    "priceFormatted": "R$ 49,90",
+    "badge": "MAIS POPULAR",
+    "mpCheckoutUrl": "https://www.mercadopago.com.br/checkout/v1/redirect?pref_id=EXEMPLO_PRO_PLAN",
+    "image": "/assets/placeholder-product.svg",
+    "description": "Desbloqueie todas as videoaulas avançadas, ferramentas PRO de dimensionamento e selo PRO no Ranking Semanal.",
+    "features": [
+      "Acesso imediato após aprovação do Pix ou Cartão",
+      "Aulas práticas de QDC, NBR 5410 e Automação",
+      "Ferramentas exclusivas e planilhas técnicas",
+      "Selo PRO destacado no Ranking Semanal"
+    ]
+  },
+  {
+    "id": "ebook-nbr5410-campo",
+    "title": "Guia de Bolso NBR 5410 para Eletricistas",
+    "type": "digital",
+    "categoryId": "nbr-5410",
+    "price": 29.9,
+    "priceFormatted": "R$ 29,90",
+    "badge": "DIGITAL PDF",
+    "mpCheckoutUrl": "https://www.mercadopago.com.br/checkout/v1/redirect?pref_id=EXEMPLO_EBOOK_NBR",
+    "image": "/assets/placeholder-product.svg",
+    "description": "Tabelas rápidas de ampacidade, queda de tensão, fatores de agrupamento e checklist de entrega de obra.",
+    "features": [
+      "PDF otimizado para celular em campo",
+      "Tabelas comentadas da NBR 5410",
+      "Exemplos resolvidos passo a passo"
+    ]
+  },
+  {
+    "id": "pack-comandos-cad",
+    "title": "Pack de Diagramas de Comandos Elétricos",
+    "type": "digital",
+    "categoryId": "automacao-iot",
+    "price": 39.9,
+    "priceFormatted": "R$ 39,90",
+    "badge": "DIGITAL",
+    "mpCheckoutUrl": "https://www.mercadopago.com.br/checkout/v1/redirect?pref_id=EXEMPLO_PACK_COMANDOS",
+    "image": "/assets/placeholder-product.svg",
+    "description": "Partida direta, reversora, estrela-triângulo e esquemas de CLP prontos para consulta e adaptação.",
+    "features": [
+      "Mais de 25 diagramas unifilares e multifilares",
+      "Lista de materiais padrão IEC",
+      "Notas de comissionamento"
+    ]
+  },
+  {
+    "id": "alicate-amperimetro-true-rms",
+    "title": "Alicate Amperímetro Digital True RMS (Recomendado)",
+    "type": "affiliate",
+    "categoryId": "eletricidade-basica",
+    "price": 249.0,
+    "priceFormatted": "R$ 249,00",
+    "badge": "AFILIADO",
+    "mpCheckoutUrl": "https://mercadolivre.com/sec/EXEMPLO_AFILIADO",
+    "image": "/assets/placeholder-product.svg",
+    "description": "Instrumento indicado para medições de corrente AC/DC, tensão True RMS e continuidade em painéis.",
+    "features": [
+      "Categoria de segurança CAT III 600V",
+      "Medição True RMS para cargas não lineares",
+      "Link de indicação oficial"
+    ]
+  }
+]

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0f14" />
+  <meta name="description" content="Política de Privacidade (LGPD) do portal sebastiãohelbert.com.br" />
+  <title>Política de Privacidade | Sebastião Helbert</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <style>
+    :root {
+      --bg-primary: #0b0f14;
+      --bg-secondary: #111822;
+      --bg-card: #151e2b;
+      --border-color: #243144;
+      --border-strong: #33455e;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --amber: #f59e0b;
+      --amber-hover: #d97706;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --cyan: #06b6d4;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand strong {
+      font-size: 1rem;
+      display: block;
+    }
+
+    .brand span {
+      font-size: 0.78rem;
+      color: var(--amber);
+      font-weight: 600;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      background: var(--amber);
+      color: #0b0f14;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-back:hover {
+      background: var(--amber-hover);
+    }
+
+    .doc-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: var(--amber-soft);
+      color: var(--amber);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 4vw, 2rem);
+      line-height: 1.2;
+    }
+
+    .updated {
+      margin: 0 0 24px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.12rem;
+      color: var(--cyan);
+    }
+
+    p, li {
+      color: var(--text-secondary);
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: var(--text-primary);
+    }
+
+    a {
+      color: var(--cyan);
+    }
+
+    .footer-links {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 480px) {
+      .doc-card {
+        padding: 20px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="topbar">
+      <a href="/" class="brand">
+        <img src="/assets/logo.svg" alt="Sebastião Helbert" width="38" height="38" />
+        <div>
+          <strong>sebastiãohelbert.com.br</strong>
+          <span>Portal Técnico de Eletrotécnica</span>
+        </div>
+      </a>
+      <a href="/" class="btn-back">← Voltar para o Portal</a>
+    </header>
+
+    <main class="doc-card">
+      <span class="badge">LGPD • PRIVACIDADE</span>
+      <h1>Política de Privacidade</h1>
+      <p class="updated">Última atualização: Dezembro de 2026</p>
+
+      <p>
+        Esta Política de Privacidade descreve como o portal <strong>sebastiãohelbert.com.br</strong> coleta, utiliza, armazena e protege os dados pessoais dos usuários, em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</strong>.
+      </p>
+
+      <h2>1. Dados Coletados via Login Google (Supabase Auth)</h2>
+      <p>
+        O acesso ao portal é realizado obrigatoriamente por meio de autenticação com sua conta Google, gerenciada pelo <strong>Supabase Auth</strong>. Durante o login, recebemos apenas os dados básicos autorizados por você:
+      </p>
+      <ul>
+        <li><strong>Nome completo e foto de perfil:</strong> exibidos no seu perfil interno e no Ranking Semanal.</li>
+        <li><strong>Endereço de e-mail:</strong> utilizado exclusivamente para identificação da sua conta, controle de acesso PRO e comunicações relacionadas a compras. O seu e-mail não é exibido publicamente no ranking.</li>
+        <li><strong>Identificador único (UUID):</strong> gerado pelo Supabase para vincular seu progresso e pedidos com segurança via Row Level Security (RLS).</li>
+      </ul>
+
+      <h2>2. Dados de Simulados, Ranking Semanal e Uso</h2>
+      <p>
+        Quando você participa dos simulados técnicos, registramos a questão respondida, a categoria, a semana ISO, se a resposta foi correta e a pontuação obtida. Esses dados alimentam o <strong>Ranking Semanal</strong> e garantem a proteção anti-farm (apenas o primeiro acerto por questão na semana é pontuado).
+      </p>
+
+      <h2>3. Dados de Compras e Pagamentos (Mercado Pago)</h2>
+      <p>
+        As transações financeiras de planos PRO e materiais digitais são processadas diretamente pelo <strong>Mercado Pago</strong> (via Pix ou Cartão). <strong>Não armazenamos números de cartão de crédito, códigos CVV ou senhas bancárias</strong> em nossos servidores.
+      </p>
+      <p>
+        Armazenamos apenas o registro do pedido (identificador do produto, valor, método de pagamento, status da transação e ID de referência do Mercado Pago) para liberar e auditar o acesso ao conteúdo adquirido.
+      </p>
+
+      <h2>4. Base Legal e Finalidade do Tratamento</h2>
+      <ul>
+        <li><strong>Execução de contrato e prestação do serviço:</strong> autenticação, exibição de ferramentas, simulados, ranking e entrega de produtos digitais/PRO.</li>
+        <li><strong>Legítimo interesse e segurança:</strong> prevenção a fraudes, bloqueio de envios duplicados e integridade do ranking semanal.</li>
+      </ul>
+
+      <h2>5. Compartilhamento e Armazenamento</h2>
+      <p>
+        Seus dados não são vendidos ou compartilhados com terceiros para fins publicitários. A infraestrutura utiliza provedores consolidados (<strong>Supabase</strong> para banco de dados e autenticação, <strong>Cloudflare Pages</strong> para entrega do frontend, <strong>Render</strong> para processamento de webhooks de pagamento e <strong>Mercado Pago</strong> para cobranças).
+      </p>
+
+      <h2>6. Seus Direitos (Art. 18 da LGPD)</h2>
+      <p>
+        Você pode, a qualquer momento, solicitar confirmação da existência de tratamento, acesso, correção de dados incompletos ou exclusão da sua conta e histórico associado, entrando em contato pelos canais oficiais divulgados no portal.
+      </p>
+
+      <div class="footer-links">
+        <span>© sebastiãohelbert.com.br</span>
+        <div>
+          <a href="/termos.html">Termos de Uso</a> · <a href="/">Ir para o Portal</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0f14" />
+  <meta name="description" content="Portal Sebastião Helbert — Ferramentas de Eletrotécnica, NBR 5410, Simulados, Ranking Semanal e Conteúdo Técnico." />
+  <title>Sebastião Helbert | Portal Técnico de Eletrotécnica</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Universal Modal Container -->
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title" class="modal-title"></h3>
+        <button id="modal-close-btn" class="btn-icon" type="button" aria-label="Fechar modal">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Gate de Autenticação Obrigatória (Google OAuth via Supabase) -->
+  <section id="auth-gate" class="auth-gate">
+    <div class="auth-bg-grid" aria-hidden="true"></div>
+    <div class="auth-container">
+      <div id="config-warning-banner" class="alert-banner alert-warning hidden" role="alert">
+        <strong>Configuração pendente:</strong> As credenciais do Supabase ainda estão como placeholder em
+        <code>src/config.js</code>. Cole sua <code>SUPABASE_URL</code> e <code>SUPABASE_ANON_KEY</code>
+        (ou defina <code>VITE_SUPABASE_URL</code> e <code>VITE_SUPABASE_ANON_KEY</code> no <code>.env</code>)
+        para habilitar o login com Google.
+      </div>
+
+      <div class="auth-card">
+        <div class="auth-brand">
+          <img src="/assets/logo.svg" alt="Logo Sebastião Helbert" class="auth-logo" width="56" height="56" />
+          <div>
+            <span class="badge badge-amber">PORTAL TÉCNICO • ELETROTÉCNICA</span>
+            <h1>sebastiãohelbert<span class="text-amber">.com.br</span></h1>
+          </div>
+        </div>
+
+        <p class="auth-lead">
+          Plataforma prática de engenharia elétrica, cálculos de campo, NBR 5410, simulados semanais com ranking e comunidade técnica.
+        </p>
+
+        <ul class="auth-features">
+          <li><span class="dot dot-amber"></span> Calculadoras técnicas (Lei de Ohm, Potência e dimensionamento)</li>
+          <li><span class="dot dot-cyan"></span> Banco de questões comentadas + Ranking Semanal anti-farm</li>
+          <li><span class="dot dot-green"></span> Videoaulas organizadas por trilha e área PRO</li>
+        </ul>
+
+        <button id="google-login-btn" class="btn btn-google btn-lg btn-block" type="button">
+          <svg class="google-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path fill="#EA4335" d="M12 5c1.6 0 3 .6 4.1 1.6l3.1-3.1C17.3 1.7 14.8 1 12 1 7.4 1 3.5 3.6 1.6 7.4l3.7 2.8C6.2 7.2 8.9 5 12 5z"/>
+            <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6l3.7 2.9c2.2-2 3.7-5 3.7-8.7z"/>
+            <path fill="#FBBC05" d="M5.3 14.8c-.2-.8-.4-1.6-.4-2.5s.2-1.7.4-2.5L1.6 7C.6 9 0 11.2 0 13.5s.6 4.5 1.6 6.5l3.7-2.9z"/>
+            <path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-3l-3.7-2.9c-1.1.7-2.5 1.2-4.3 1.2-3.1 0-5.8-2.1-6.7-5l-3.7 2.9C3.5 21.4 7.4 24 12 24z"/>
+          </svg>
+          <span>Entrar com Google</span>
+        </button>
+
+        <p class="auth-footnote">
+          Acesso exclusivo para membros autenticados. Seus dados são protegidos via Supabase Auth + RLS.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shell Principal do App (exibido após autenticação) -->
+  <div id="app-shell" class="app-shell hidden">
+    <!-- Sidebar Desktop + Drawer Mobile -->
+    <aside id="sidebar" class="sidebar" aria-label="Navegação principal">
+      <div class="sidebar-header">
+        <a href="#home" class="brand-link">
+          <img src="/assets/logo.svg" alt="Sebastião Helbert" width="36" height="36" />
+          <div class="brand-text">
+            <strong>Sebastião Helbert</strong>
+            <span>Eletrotécnica &amp; IoT</span>
+          </div>
+        </a>
+        <button id="close-drawer-btn" class="btn-icon mobile-only" type="button" aria-label="Fechar menu">&times;</button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#home" class="nav-link" data-route="home">
+          <span class="nav-icon">⚡</span>
+          <span>Início</span>
+        </a>
+        <a href="#ferramentas" class="nav-link" data-route="ferramentas">
+          <span class="nav-icon">🛠️</span>
+          <span>Ferramentas</span>
+        </a>
+        <a href="#videos" class="nav-link" data-route="videos">
+          <span class="nav-icon">🎬</span>
+          <span>Vídeos</span>
+        </a>
+        <a href="#questoes" class="nav-link" data-route="questoes">
+          <span class="nav-icon">📝</span>
+          <span>Questões</span>
+        </a>
+        <a href="#ranking" class="nav-link" data-route="ranking">
+          <span class="nav-icon">🏆</span>
+          <span>Ranking Semanal</span>
+        </a>
+        <a href="#loja" class="nav-link" data-route="loja">
+          <span class="nav-icon">🛒</span>
+          <span>Loja &amp; PRO</span>
+        </a>
+      </nav>
+
+      <!-- Card Fixo Comunidade WhatsApp -->
+      <div class="sidebar-whatsapp-card">
+        <div class="wa-header">
+          <span class="wa-badge">COMUNIDADE</span>
+          <strong>Grupo Técnico</strong>
+        </div>
+        <p>Tire dúvidas de campo, normas e elétrica com outros profissionais.</p>
+        <a id="whatsapp-sidebar-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm btn-block">
+          Entrar no WhatsApp
+        </a>
+      </div>
+
+      <!-- Perfil do Usuário -->
+      <div class="sidebar-user" id="sidebar-user-box">
+        <div class="skeleton skeleton-profile"></div>
+      </div>
+    </aside>
+
+    <!-- Backdrop do Drawer Mobile -->
+    <div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
+
+    <!-- Área Principal -->
+    <div class="main-wrapper">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="open-drawer-btn" class="btn-icon mobile-only" type="button" aria-label="Abrir menu">
+            ☰
+          </button>
+          <h2 id="page-title" class="page-title">Início</h2>
+        </div>
+        <div class="topbar-right">
+          <span id="pro-status-pill" class="badge badge-muted">Carregando...</span>
+          <button id="logout-btn" class="btn btn-ghost btn-sm" type="button">Sair</button>
+        </div>
+      </header>
+
+      <main id="app-content" class="app-content" tabindex="-1">
+        <!-- Conteúdo dinâmico das rotas -->
+      </main>
+    </div>
+
+    <!-- Barra de Navegação Inferior Mobile -->
+    <nav class="mobile-bottom-nav" aria-label="Navegação rápida mobile">
+      <a href="#home" class="bottom-nav-item" data-route="home">
+        <span>⚡</span><small>Início</small>
+      </a>
+      <a href="#ferramentas" class="bottom-nav-item" data-route="ferramentas">
+        <span>🛠️</span><small>Calc</small>
+      </a>
+      <a href="#questoes" class="bottom-nav-item" data-route="questoes">
+        <span>📝</span><small>Quiz</small>
+      </a>
+      <a href="#ranking" class="bottom-nav-item" data-route="ranking">
+        <span>🏆</span><small>Rank</small>
+      </a>
+      <a href="#loja" class="bottom-nav-item" data-route="loja">
+        <span>🛒</span><small>PRO</small>
+      </a>
+    </nav>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

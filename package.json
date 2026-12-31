@@ -1,0 +1,18 @@
+{
+  "name": "sebastiaohelbert-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portal técnico de Eletrotécnica, Ferramentas, Simulados e Comunidade — sebastiãohelbert.com.br",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

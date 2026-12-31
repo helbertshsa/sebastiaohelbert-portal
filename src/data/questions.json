@@ -1,0 +1,77 @@
+[
+  {
+    "id": "q-ohm-01",
+    "categoryId": "eletricidade-basica",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Um chuveiro elétrico de 5.500 W opera ligado em uma rede monofásica de 220 V. Considerando carga puramente resistiva, qual é a corrente nominal aproximada consumida?",
+    "alternativas": [
+      "12,5 A",
+      "20,0 A",
+      "25,0 A",
+      "43,3 A"
+    ],
+    "gabarito": 2,
+    "explicacao": "Pela fórmula P = V × I, temos I = P / V = 5500 / 220 = 25,0 A."
+  },
+  {
+    "id": "q-ohm-02",
+    "categoryId": "eletricidade-basica",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Dois resistores de 10 Ω e 10 Ω são associados em paralelo e alimentados por uma fonte de 12 V CC. Qual é a corrente total fornecida pela fonte?",
+    "alternativas": [
+      "0,6 A",
+      "1,2 A",
+      "2,4 A",
+      "4,8 A"
+    ],
+    "gabarito": 2,
+    "explicacao": "Em paralelo, Req = (10 × 10) / (10 + 10) = 5 Ω. Pela Lei de Ohm, I = V / Req = 12 / 5 = 2,4 A."
+  },
+  {
+    "id": "q-nbr-01",
+    "categoryId": "nbr-5410",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Segundo a ABNT NBR 5410, qual é a seção mínima exigida para condutores de cobre em circuitos de força (tomadas de uso geral) em instalações residenciais?",
+    "alternativas": [
+      "1,5 mm²",
+      "2,5 mm²",
+      "4,0 mm²",
+      "6,0 mm²"
+    ],
+    "gabarito": 1,
+    "explicacao": "A NBR 5410 estabelece seção mínima de 1,5 mm² para iluminação e 2,5 mm² para circuitos de força/tomadas."
+  },
+  {
+    "id": "q-nbr-02",
+    "categoryId": "nbr-5410",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Qual é a função principal do Dispositivo Diferencial Residual (IDR) de alta sensibilidade (30 mA) em um quadro de distribuição?",
+    "alternativas": [
+      "Proteger contra surtos atmosféricos na rede",
+      "Limitar a corrente de curto-circuito trifásico",
+      "Proteger pessoas contra choques elétricos por fuga de corrente à terra",
+      "Corrigir o fator de potência da instalação"
+    ],
+    "gabarito": 2,
+    "explicacao": "O IDR monitora a soma vetorial das correntes e desarma rapidamente quando detecta fuga para a terra (ex.: 30 mA), protegendo contra choques."
+  },
+  {
+    "id": "q-auto-01",
+    "categoryId": "automacao-iot",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Em comandos elétricos de motores trifásicos, qual componente tem a função específica de proteger o motor contra sobrecarga térmica prolongada?",
+    "alternativas": [
+      "Relé térmico de sobrecarga",
+      "Contator auxiliar",
+      "Sinaleiro LED",
+      "Chave fim de curso"
+    ],
+    "gabarito": 0,
+    "explicacao": "O relé térmico (ou relé de sobrecarga) atua por lâminas bimetálicas ou medição eletrônica quando a corrente excede o ajuste nominal por tempo prolongado."
+  }
+]
