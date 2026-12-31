@@ -1,19 +1,17 @@
 import { getCategories } from '../../core/registry.js';
 import { getSupabase } from '../../core/auth.js';
 import { escapeHtml, renderSkeleton, showToast, withButtonLock } from '../../core/ui-feedback.js';
-import { getCurrentIsoWeek } from '../quiz/quiz.js';
 
 export function renderRankingView(container, appState) {
   const categories = getCategories();
   let selectedCategory = 'all';
-  const isoWeek = getCurrentIsoWeek();
 
   container.innerHTML = `
     <div class="section-header">
       <div>
-        <h2>🏆 Ranking Semanal</h2>
+        <h2>🏆 Ranking Geral</h2>
         <p class="section-subtitle">
-          Classificação da semana ISO <span class="mono text-amber">${isoWeek}</span> • Pontuação justa (1º acerto por questão).
+          Pontuação acumulada pelos participantes • Regra anti-farm (1º acerto válido por questão).
         </p>
       </div>
       <button id="refresh-ranking-btn" class="btn btn-secondary btn-sm" type="button">Atualizar</button>
@@ -46,7 +44,7 @@ export function renderRankingView(container, appState) {
     if (!sb) {
       bodyEl.innerHTML = `
         <div class="alert-banner alert-warning">
-          Conecte o Supabase em <code>src/config.js</code> para visualizar o Ranking Semanal ao vivo.
+          Conecte o Supabase em <code>src/config.js</code> para visualizar o Ranking ao vivo.
         </div>
       `;
       return;
@@ -54,8 +52,7 @@ export function renderRankingView(container, appState) {
 
     let query = sb
       .from('weekly_ranking')
-      .select('user_id, full_name, avatar_url, is_pro, category_id, total_points, correct_count, iso_week')
-      .eq('iso_week', isoWeek);
+      .select('user_id, full_name, avatar_url, is_pro, category_id, total_points, correct_count');
 
     if (selectedCategory !== 'all') {
       query = query.eq('category_id', selectedCategory);
@@ -94,7 +91,7 @@ export function renderRankingView(container, appState) {
       bodyEl.innerHTML = `
         <div class="card">
           <p class="text-muted" style="margin:0;">
-            Ainda não há pontuações registradas nesta semana (${isoWeek}). Responda questões no Simulado para liderar o ranking!
+            Ainda não há pontuações registradas no Ranking. Responda questões no Simulado para pontuar!
           </p>
         </div>
       `;

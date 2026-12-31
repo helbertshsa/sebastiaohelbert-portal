@@ -28,7 +28,7 @@ export function renderStoreView(container, appState) {
         ${
           appState.isPro
             ? '<span class="badge badge-green">✔ Você já é Membro PRO</span>'
-            : '<span class="badge badge-amber">⚡ Liberação automática via Webhook</span>'
+            : '<span class="badge badge-amber">⚡ Liberação automática</span>'
         }
       </div>
 

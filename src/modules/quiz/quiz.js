@@ -35,8 +35,7 @@ export function renderQuizView(container, appState) {
         <div>
           <h2>📝 Simulado Técnico</h2>
           <p class="section-subtitle">
-            Semana ISO atual: <span class="mono text-amber">${isoWeek}</span> •
-            Apenas o <strong>1º acerto</strong> por questão na semana pontua no Ranking (anti-farm).
+            Treine por trilha ou com todas as questões • Apenas o <strong>1º acerto válido</strong> por questão pontua no Ranking (anti-farm).
           </p>
         </div>
         <div class="badge badge-cyan">${questions.length} questões</div>
@@ -188,14 +187,14 @@ export function renderQuizView(container, appState) {
           const sb = getSupabase();
           if (sb && appState.user) {
             if (isCorrect) {
-              // Anti-farm: verifica se já pontuou nesta questão nesta semana ISO
+              // Anti-farm: verifica se o usuário já pontuou nesta questão
               const { data: existingScore, error: checkErr } = await sb
                 .from('quiz_attempts')
                 .select('id')
                 .eq('user_id', appState.user.id)
                 .eq('question_id', q.id)
-                .eq('iso_week', isoWeek)
                 .gt('points_awarded', 0)
+                .limit(1)
                 .maybeSingle();
 
               if (checkErr) {
@@ -236,12 +235,12 @@ export function renderQuizView(container, appState) {
           if (isCorrect) {
             if (alreadyScoredThisWeek) {
               showToast(
-                'Acertou! Você já pontuou nesta questão nesta semana ISO (anti-farm ativo).',
+                'Acertou! Você já pontuou nesta questão anteriormente (anti-farm ativo).',
                 'info',
                 4800
               );
             } else {
-              showToast(`Parabéns! +${awardedPoints || q.points} pontos no Ranking Semanal!`, 'success');
+              showToast(`Parabéns! +${awardedPoints || q.points} pontos no Ranking!`, 'success');
             }
           } else {
             showToast('Resposta incorreta. Confira a explicação abaixo.', 'warning');

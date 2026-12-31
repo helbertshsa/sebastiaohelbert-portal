@@ -1,23 +1,23 @@
 [
   {
-    "id": "eletricidade-basica",
-    "name": "Eletricidade Básica",
-    "shortName": "Básica",
-    "description": "Lei de Ohm, potência elétrica, associação de resistores, tensão, corrente e análise de circuitos.",
+    "id": "matematica-aplicada",
+    "name": "Nivelamento de Matemática Aplicada",
+    "shortName": "Matemática",
+    "description": "Razão, proporção, regra de três, notação científica, trigonometria básica e álgebra aplicada à engenharia.",
     "color": "#f59e0b"
   },
   {
-    "id": "nbr-5410",
-    "name": "Instalações NBR 5410",
-    "shortName": "NBR 5410",
-    "description": "Dimensionamento de condutores, queda de tensão, disjuntores, DR, DPS e quadros de distribuição.",
+    "id": "fisica-aplicada",
+    "name": "Nivelamento de Física Aplicada",
+    "shortName": "Física",
+    "description": "Grandezas físicas, SI, conversão de unidades, energia, trabalho, potência mecânica e eletrostática.",
     "color": "#06b6d4"
   },
   {
-    "id": "automacao-iot",
-    "name": "Automação & IoT",
-    "shortName": "Automação",
-    "description": "Comandos elétricos, CLPs, inversores de frequência, sensores industriais e telemetria IoT.",
+    "id": "eletricidade-1",
+    "name": "Eletricidade I",
+    "shortName": "Eletricidade I",
+    "description": "Tensão, corrente, resistência, Lei de Ohm, potência elétrica, associação de resistores e circuitos CC/CA.",
     "color": "#22c55e"
   }
 ]

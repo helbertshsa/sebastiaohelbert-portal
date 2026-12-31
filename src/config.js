@@ -13,9 +13,9 @@ export const CONFIG = {
   SUPABASE_URL: import.meta.env.VITE_SUPABASE_URL || 'https://elbylgbigxyiwnyuxffj.supabase.co',
   SUPABASE_ANON_KEY: import.meta.env.VITE_SUPABASE_ANON_KEY || 'sb_publishable_TxZVyttLLOy8kk4I0HZmnA_uAHBhJIU',
 
-  // Comunidade WhatsApp
+  // Contato direto WhatsApp
   WHATSAPP_GROUP_URL:
-    import.meta.env.VITE_WHATSAPP_GROUP_URL || 'https://chat.whatsapp.com/SEU_CONVITE_AQUI',
+    import.meta.env.VITE_WHATSAPP_GROUP_URL || 'https://wa.me/5561980664536',
 
   // Mercado Pago (Chave pública + URL base do Checkout Pro)
   MP_PUBLIC_KEY: import.meta.env.VITE_MP_PUBLIC_KEY || 'APP_USR-SUA-CHAVE-PUBLICA-MP',

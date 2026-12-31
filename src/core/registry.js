@@ -1,5 +1,5 @@
 /**
- * Registry extensível de categorias, ferramentas, vídeos, loja e questões.
+ * Registry extensível de trilhas (categorias), ferramentas, vídeos, loja e questões.
  * Basta adicionar novos itens nos arquivos em src/data/ para aparecerem no portal.
  */
 
@@ -7,7 +7,7 @@ import categoriesData from '../data/categories.json';
 import videosData from '../data/videos.json';
 import storeData from '../data/store.json';
 import questionsData from '../data/questions.json';
-import { TOOLS_REGISTRY } from '../data/tools.registry.js';
+import { TOOL_CATEGORIES, TOOLS_REGISTRY } from '../data/tools.registry.js';
 
 export function getCategories() {
   return categoriesData;
@@ -17,9 +17,13 @@ export function getCategoryById(categoryId) {
   return categoriesData.find((c) => c.id === categoryId) || null;
 }
 
-export function getTools(categoryId = 'all') {
-  if (!categoryId || categoryId === 'all') return TOOLS_REGISTRY;
-  return TOOLS_REGISTRY.filter((t) => t.categoryId === categoryId);
+export function getToolCategories() {
+  return TOOL_CATEGORIES;
+}
+
+export function getTools(toolCategory = 'all') {
+  if (!toolCategory || toolCategory === 'all') return TOOLS_REGISTRY;
+  return TOOLS_REGISTRY.filter((t) => t.toolCategory === toolCategory);
 }
 
 export function getToolById(toolId) {
@@ -27,8 +31,11 @@ export function getToolById(toolId) {
 }
 
 export function getVideos(categoryId = 'all') {
-  if (!categoryId || categoryId === 'all') return videosData;
-  return videosData.filter((v) => v.categoryId === categoryId);
+  const list =
+    !categoryId || categoryId === 'all'
+      ? [...videosData]
+      : videosData.filter((v) => v.categoryId === categoryId);
+  return list.sort((a, b) => (a.order ?? 999) - (b.order ?? 999));
 }
 
 export function getStoreItems({ categoryId = 'all', type = 'all' } = {}) {

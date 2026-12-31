@@ -1,42 +1,38 @@
 [
   {
-    "id": "vid-ohm-pratico",
+    "id": "vid-mat-01",
+    "order": 1,
+    "title": "Notação Científica, Prefixos do SI e Conversão de Unidades",
+    "categoryId": "matematica-aplicada",
+    "youtubeUrl": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+    "youtubeId": "M7lc1UVf-VE",
+    "isPro": false
+  },
+  {
+    "id": "vid-fis-01",
+    "order": 2,
+    "title": "Grandezas Elétricas, Energia, Trabalho e Potência",
+    "categoryId": "fisica-aplicada",
+    "youtubeUrl": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+    "youtubeId": "M7lc1UVf-VE",
+    "isPro": false
+  },
+  {
+    "id": "vid-ele-01",
+    "order": 3,
     "title": "Lei de Ohm e Potência Elétrica na Prática de Campo",
-    "categoryId": "eletricidade-basica",
+    "categoryId": "eletricidade-1",
+    "youtubeUrl": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
     "youtubeId": "M7lc1UVf-VE",
-    "duration": "14:20",
-    "tags": ["Lei de Ohm", "Potência", "Multímetro"],
-    "isPro": false,
-    "description": "Entenda como relacionar Tensão (V), Corrente (I), Resistência (R) e Potência (W) em medições reais."
+    "isPro": false
   },
   {
-    "id": "vid-nbr5410-disjuntor",
-    "title": "Como Dimensionar Cabo e Disjuntor pela NBR 5410",
-    "categoryId": "nbr-5410",
+    "id": "vid-ele-02",
+    "order": 4,
+    "title": "Análise de Circuitos Série, Paralelo e Misto",
+    "categoryId": "eletricidade-1",
+    "youtubeUrl": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
     "youtubeId": "M7lc1UVf-VE",
-    "duration": "22:45",
-    "tags": ["NBR 5410", "Disjuntores", "Ampacidade"],
-    "isPro": false,
-    "description": "Critérios de capacidade de condução de corrente, fatores de correção e coordenação com disjuntor DIN."
-  },
-  {
-    "id": "vid-dr-dps-qdc",
-    "title": "Montagem Avançada de QDC com IDR e DPS Classe II",
-    "categoryId": "nbr-5410",
-    "youtubeId": "M7lc1UVf-VE",
-    "duration": "28:10",
-    "tags": ["IDR", "DPS", "QDC", "Aterramento"],
-    "isPro": true,
-    "description": "Esquema completo TN-S e TT, barramentos de neutro e proteção, e erros comuns em inspeções."
-  },
-  {
-    "id": "vid-clp-modbus",
-    "title": "CLP + Inversor de Frequência via Modbus RTU",
-    "categoryId": "automacao-iot",
-    "youtubeId": "M7lc1UVf-VE",
-    "duration": "31:05",
-    "tags": ["CLP", "Modbus", "Inversor"],
-    "isPro": true,
-    "description": "Parametrização de partida, leitura de corrente e controle de velocidade via rede industrial RS-485."
+    "isPro": true
   }
 ]

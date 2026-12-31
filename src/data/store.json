@@ -3,59 +3,59 @@
     "id": "pro-assinatura-anual",
     "title": "Portal PRO — Acesso Completo",
     "type": "pro_plan",
-    "categoryId": "nbr-5410",
+    "categoryId": "eletricidade-1",
     "price": 49.9,
     "priceFormatted": "R$ 49,90",
     "badge": "MAIS POPULAR",
     "mpCheckoutUrl": "https://www.mercadopago.com.br/checkout/v1/redirect?pref_id=EXEMPLO_PRO_PLAN",
     "image": "/assets/placeholder-product.svg",
-    "description": "Desbloqueie todas as videoaulas avançadas, ferramentas PRO de dimensionamento e selo PRO no Ranking Semanal.",
+    "description": "Desbloqueie todos os vídeos avançados, ferramentas PRO dedicadas e selo PRO no Ranking.",
     "features": [
       "Acesso imediato após aprovação do Pix ou Cartão",
-      "Aulas práticas de QDC, NBR 5410 e Automação",
+      "Vídeos completos das trilhas avançadas",
       "Ferramentas exclusivas e planilhas técnicas",
-      "Selo PRO destacado no Ranking Semanal"
+      "Selo PRO destacado no Ranking"
     ]
   },
   {
     "id": "ebook-nbr5410-campo",
-    "title": "Guia de Bolso NBR 5410 para Eletricistas",
+    "title": "Guia de Bolso Técnico para Campo",
     "type": "digital",
-    "categoryId": "nbr-5410",
+    "categoryId": "eletricidade-1",
     "price": 29.9,
     "priceFormatted": "R$ 29,90",
     "badge": "DIGITAL PDF",
     "mpCheckoutUrl": "https://www.mercadopago.com.br/checkout/v1/redirect?pref_id=EXEMPLO_EBOOK_NBR",
     "image": "/assets/placeholder-product.svg",
-    "description": "Tabelas rápidas de ampacidade, queda de tensão, fatores de agrupamento e checklist de entrega de obra.",
+    "description": "Tabelas rápidas, fórmulas de eletricidade, conversão de unidades e checklist de campo.",
     "features": [
       "PDF otimizado para celular em campo",
-      "Tabelas comentadas da NBR 5410",
+      "Resumo prático de fórmulas e unidades",
       "Exemplos resolvidos passo a passo"
     ]
   },
   {
     "id": "pack-comandos-cad",
-    "title": "Pack de Diagramas de Comandos Elétricos",
+    "title": "Caderno de Exercícios Resolvidos",
     "type": "digital",
-    "categoryId": "automacao-iot",
+    "categoryId": "matematica-aplicada",
     "price": 39.9,
     "priceFormatted": "R$ 39,90",
     "badge": "DIGITAL",
     "mpCheckoutUrl": "https://www.mercadopago.com.br/checkout/v1/redirect?pref_id=EXEMPLO_PACK_COMANDOS",
     "image": "/assets/placeholder-product.svg",
-    "description": "Partida direta, reversora, estrela-triângulo e esquemas de CLP prontos para consulta e adaptação.",
+    "description": "Listas comentadas de Matemática Aplicada, Física Aplicada e Eletricidade I para fixação.",
     "features": [
-      "Mais de 25 diagramas unifilares e multifilares",
-      "Lista de materiais padrão IEC",
-      "Notas de comissionamento"
+      "Exercícios passo a passo com gabarito",
+      "Revisão de prefixos, potências e circuitos",
+      "Material pronto para impressão ou tablet"
     ]
   },
   {
     "id": "alicate-amperimetro-true-rms",
     "title": "Alicate Amperímetro Digital True RMS (Recomendado)",
     "type": "affiliate",
-    "categoryId": "eletricidade-basica",
+    "categoryId": "eletricidade-1",
     "price": 249.0,
     "priceFormatted": "R$ 249,00",
     "badge": "AFILIADO",

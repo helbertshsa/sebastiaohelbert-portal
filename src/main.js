@@ -8,7 +8,7 @@ import {
   signOut,
 } from './core/auth.js';
 import { initDrawerControls, initRouter, navigateTo } from './core/router.js';
-import { getCategories, getCategoryById, getToolById, getTools, getVideos } from './core/registry.js';
+import { getCategories, getCategoryById, getToolById, getToolCategories, getTools, getVideos } from './core/registry.js';
 import {
   escapeHtml,
   initModalHandlers,
@@ -26,7 +26,7 @@ const appState = {
   isPro: false,
   selectedToolId: 'ohm-calc',
   videoCategory: 'all',
-  toolCategory: 'all',
+  toolCategory: 'basicas',
 };
 
 const authGateEl = document.getElementById('auth-gate');
@@ -92,22 +92,18 @@ function renderHomeView(container) {
   container.innerHTML = `
     <section class="hero-banner">
       <div>
-        <span class="badge badge-amber">PORTAL TÉCNICO • ELETROTÉCNICA</span>
+        <span class="badge badge-amber">PORTAL TÉCNICO</span>
         <h2>Bem-vindo, ${escapeHtml(name)}! ⚡</h2>
-        <p class="text-muted" style="margin:0; max-width:620px;">
-          Acesse calculadoras de campo, simulados com Ranking Semanal, videoaulas por trilha e nossa comunidade técnica no WhatsApp.
+        <p class="text-muted" style="margin:0; max-width:660px;">
+          Explore ferramentas técnicas de engenharia e campo, vídeos por trilhas de conhecimento, simulados, nossa comunidade técnica e a loja oficial.
         </p>
-      </div>
-      <div class="hero-actions">
-        <button class="btn btn-primary" data-go="ferramentas" type="button">Abrir Calculadora Ohm</button>
-        <button class="btn btn-secondary" data-go="questoes" type="button">Fazer Simulado</button>
       </div>
     </section>
 
     <div class="section-header">
       <div>
         <h3>Trilhas de Conhecimento</h3>
-        <p class="section-subtitle">Conteúdo organizado por especialidade para estudo e consulta rápida.</p>
+        <p class="section-subtitle">Conteúdo organizado por trilha para estudo e consulta rápida.</p>
       </div>
     </div>
 
@@ -119,7 +115,7 @@ function renderHomeView(container) {
           <span class="badge badge-cyan" style="align-self:flex-start;">${escapeHtml(cat.shortName)}</span>
           <h3 class="card-title">${escapeHtml(cat.name)}</h3>
           <p class="card-desc">${escapeHtml(cat.description)}</p>
-          <button class="btn btn-ghost btn-sm" data-go="videos" type="button">Ver Aulas da Trilha →</button>
+          <button class="btn btn-ghost btn-sm" data-go="videos" type="button">Ver Vídeos da Trilha →</button>
         </article>
       `
         )
@@ -129,12 +125,12 @@ function renderHomeView(container) {
     <div class="card" style="background: linear-gradient(135deg, rgba(37,211,102,0.12), var(--bg-card)); border-color: rgba(37,211,102,0.35);">
       <div class="section-header" style="margin-bottom:0;">
         <div>
-          <span class="wa-badge">COMUNIDADE NO WHATSAPP</span>
-          <h3 style="margin:6px 0 4px;">Grupo Técnico Sebastião Helbert</h3>
-          <p class="text-muted" style="margin:0;">Networking, dúvidas de NBR 5410, comandos elétricos e dia a dia de campo.</p>
+          <span class="wa-badge">CONTATO DIRETO WHATSAPP</span>
+          <h3 style="margin:6px 0 4px;">Fale com Sebastião Helbert</h3>
+          <p class="text-muted" style="margin:0;">Atendimento direto para dúvidas técnicas, suporte e informações sobre conteúdos.</p>
         </div>
         <a href="${escapeHtml(CONFIG.WHATSAPP_GROUP_URL)}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
-          Entrar no Grupo ↗
+          Falar no WhatsApp ↗
         </a>
       </div>
     </div>
@@ -145,29 +141,83 @@ function renderHomeView(container) {
   });
 }
 
-async function renderToolsView(container) {
-  const categories = getCategories();
+async function renderDedicatedToolPage(container, tool) {
+  container.innerHTML = `
+    <div class="section-header">
+      <div>
+        <button id="back-to-tools-btn" class="btn btn-ghost btn-sm" type="button" style="margin-bottom:10px;">
+          ← Voltar para Ferramentas
+        </button>
+        <h2>${tool.icon} ${escapeHtml(tool.name)}</h2>
+        <p class="section-subtitle">${escapeHtml(tool.description)}</p>
+      </div>
+      <span class="badge ${tool.isPro ? 'badge-amber' : 'badge-green'}">
+        ${tool.isPro ? '🔒 PRO' : 'GRATUITA'}
+      </span>
+    </div>
+    <div id="dedicated-tool-stage"></div>
+  `;
+
+  container.querySelector('#back-to-tools-btn')?.addEventListener('click', () => {
+    navigateTo('ferramentas');
+  });
+
+  const stage = container.querySelector('#dedicated-tool-stage');
+  if (tool.isPro && !appState.isPro) {
+    stage.innerHTML = renderProLockCard(
+      tool.name,
+      'Esta ferramenta dedicada faz parte do Plano PRO. Assine para liberar todas as ferramentas avançadas.'
+    );
+    bindGoProButtons(stage);
+    return;
+  }
+
+  if (typeof tool.load === 'function') {
+    stage.innerHTML = renderSkeleton('card', 1);
+    const mod = await tool.load();
+    mod.renderTool(stage);
+  } else {
+    stage.innerHTML = `
+      <div class="card">
+        <p class="text-muted" style="margin:0;">
+          Esta ferramenta avançada está em preparação na rota dedicada <code>#ferramentas/${escapeHtml(tool.id)}</code>.
+        </p>
+      </div>
+    `;
+  }
+}
+
+async function renderToolsView(container, subRoute = null) {
+  if (subRoute) {
+    const dedicatedTool = getToolById(subRoute);
+    if (dedicatedTool) {
+      await renderDedicatedToolPage(container, dedicatedTool);
+      return;
+    }
+  }
+
+  const toolCategories = getToolCategories();
   const tools = getTools(appState.toolCategory);
-  const activeTool = getToolById(appState.selectedToolId) || tools[0];
+  const inlineTool = tools.find((t) => t.inlineOnGallery) || getToolById('ohm-calc');
 
   container.innerHTML = `
     <div class="section-header">
       <div>
-        <h2>🛠️ Ferramentas Técnicas</h2>
-        <p class="section-subtitle">Módulos plug-and-play de cálculo para bancada e campo.</p>
+        <h2>🛠️ Galeria de Ferramentas</h2>
+        <p class="section-subtitle">Ferramentas práticas de cálculo e apoio técnico para bancada e campo.</p>
       </div>
     </div>
 
     <div class="filter-bar">
-      <button class="filter-chip ${appState.toolCategory === 'all' ? 'active' : ''}" data-cat="all" type="button">Todas</button>
-      ${categories
+      ${toolCategories
         .map(
           (c) => `
-        <button class="filter-chip ${appState.toolCategory === c.id ? 'active' : ''}" data-cat="${escapeHtml(c.id)}" type="button">
-          ${escapeHtml(c.shortName)}
+        <button class="filter-chip ${appState.toolCategory === c.id ? 'active' : ''}" data-tcat="${escapeHtml(c.id)}" type="button">
+          ${escapeHtml(c.label)}
         </button>`
         )
         .join('')}
+      <button class="filter-chip ${appState.toolCategory === 'all' ? 'active' : ''}" data-tcat="all" type="button">Todas</button>
     </div>
 
     <div class="cards-grid" style="margin-bottom:24px;">
@@ -183,8 +233,19 @@ async function renderToolsView(container) {
           </div>
           <h3 class="card-title">${escapeHtml(tool.name)}</h3>
           <p class="card-desc">${escapeHtml(tool.description)}</p>
-          <button class="btn ${activeTool?.id === tool.id ? 'btn-primary' : 'btn-secondary'} btn-sm select-tool-btn" data-tool="${escapeHtml(tool.id)}" type="button">
-            ${tool.isPro && !appState.isPro ? 'Desbloquear Ferramenta' : 'Abrir Ferramenta'}
+          <button
+            class="btn ${tool.inlineOnGallery ? 'btn-primary' : 'btn-secondary'} btn-sm open-tool-btn"
+            data-tool="${escapeHtml(tool.id)}"
+            data-dedicated="${tool.dedicatedRoute ? 'true' : 'false'}"
+            type="button"
+          >
+            ${
+              tool.dedicatedRoute
+                ? tool.isPro && !appState.isPro
+                  ? 'Ver Detalhes (PRO) →'
+                  : 'Abrir Página Dedicada →'
+                : 'Usar Nesta Página ↓'
+            }
           </button>
         </article>
       `
@@ -195,36 +256,44 @@ async function renderToolsView(container) {
     <div id="active-tool-stage"></div>
   `;
 
-  container.querySelectorAll('.filter-chip').forEach((btn) => {
+  container.querySelectorAll('[data-tcat]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      appState.toolCategory = btn.dataset.cat;
+      appState.toolCategory = btn.dataset.tcat;
       renderToolsView(container);
     });
   });
 
-  container.querySelectorAll('.select-tool-btn').forEach((btn) => {
+  container.querySelectorAll('.open-tool-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
-      appState.selectedToolId = btn.dataset.tool;
-      renderToolsView(container);
+      const toolId = btn.dataset.tool;
+      if (btn.dataset.dedicated === 'true') {
+        navigateTo('ferramentas', toolId);
+      } else {
+        appState.selectedToolId = toolId;
+        container.querySelector('#active-tool-stage')?.scrollIntoView({ behavior: 'smooth' });
+      }
     });
   });
 
   const stage = container.querySelector('#active-tool-stage');
-  if (!activeTool) return;
-
-  if (activeTool.isPro && !appState.isPro) {
-    stage.innerHTML = renderProLockCard(
-      activeTool.name,
-      'Esta ferramenta faz parte do Plano PRO. Assine para liberar todas as calculadoras avançadas.'
-    );
-    bindGoProButtons(stage);
-    return;
-  }
-
-  if (typeof activeTool.load === 'function') {
+  if (inlineTool && typeof inlineTool.load === 'function') {
     stage.innerHTML = renderSkeleton('card', 1);
-    const mod = await activeTool.load();
+    const mod = await inlineTool.load();
     mod.renderTool(stage);
+  }
+}
+
+function extractYoutubeId(video) {
+  if (video.youtubeId) return video.youtubeId;
+  if (!video.youtubeUrl) return '';
+  try {
+    const url = new URL(video.youtubeUrl);
+    if (url.hostname.includes('youtu.be')) {
+      return url.pathname.replace('/', '');
+    }
+    return url.searchParams.get('v') || '';
+  } catch {
+    return '';
   }
 }
 
@@ -235,18 +304,18 @@ function renderVideosView(container) {
   container.innerHTML = `
     <div class="section-header">
       <div>
-        <h2>🎬 Videoaulas Técnicas</h2>
-        <p class="section-subtitle">Aulas práticas organizadas por categoria. Conteúdos PRO marcados com cadeado.</p>
+        <h2>🎬 Vídeos</h2>
+        <p class="section-subtitle">Conteúdos organizados por trilha de conhecimento e ordem de estudo.</p>
       </div>
     </div>
 
     <div class="filter-bar">
-      <button class="filter-chip ${appState.videoCategory === 'all' ? 'active' : ''}" data-cat="all" type="button">Todas</button>
+      <button class="filter-chip ${appState.videoCategory === 'all' ? 'active' : ''}" data-cat="all" type="button">Todas as Trilhas</button>
       ${categories
         .map(
           (c) => `
         <button class="filter-chip ${appState.videoCategory === c.id ? 'active' : ''}" data-cat="${escapeHtml(c.id)}" type="button">
-          ${escapeHtml(c.shortName)}
+          ${escapeHtml(c.name)}
         </button>`
         )
         .join('')}
@@ -257,22 +326,23 @@ function renderVideosView(container) {
         .map((v) => {
           const cat = getCategoryById(v.categoryId);
           const locked = v.isPro && !appState.isPro;
+          const ytId = extractYoutubeId(v);
           return `
             <article class="card">
               <div class="card-meta" style="justify-content:space-between;">
-                <span class="badge badge-cyan">${escapeHtml(cat?.shortName || v.categoryId)}</span>
+                <span class="badge badge-cyan">${escapeHtml(cat?.name || v.categoryId)}</span>
                 <span class="badge ${v.isPro ? 'badge-amber' : 'badge-green'}">
-                  ${v.isPro ? '🔒 PRO' : 'GRATUITA'} • ${escapeHtml(v.duration)}
+                  #${v.order ?? '-'} • ${v.isPro ? '🔒 PRO' : 'GRATUITO'}
                 </span>
               </div>
 
               ${
                 locked
-                  ? renderProLockCard(v.title, v.description)
+                  ? renderProLockCard(v.title, 'Conteúdo exclusivo para membros PRO.')
                   : `
                 <div class="video-frame-wrap">
                   <iframe
-                    src="https://www.youtube-nocookie.com/embed/${escapeHtml(v.youtubeId)}"
+                    src="https://www.youtube-nocookie.com/embed/${escapeHtml(ytId)}"
                     title="${escapeHtml(v.title)}"
                     loading="lazy"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -280,13 +350,8 @@ function renderVideosView(container) {
                   ></iframe>
                 </div>
                 <h3 class="card-title">${escapeHtml(v.title)}</h3>
-                <p class="card-desc">${escapeHtml(v.description)}</p>
               `
               }
-
-              <div class="card-meta">
-                ${(v.tags || []).map((t) => `<span class="badge badge-muted">#${escapeHtml(t)}</span>`).join('')}
-              </div>
             </article>
           `;
         })
@@ -304,13 +369,13 @@ function renderVideosView(container) {
   bindGoProButtons(container);
 }
 
-function renderRoute(route) {
+function renderRoute(route, subRoute = null) {
   if (!appState.user) return;
   appContentEl.innerHTML = '';
 
   switch (route) {
     case 'ferramentas':
-      renderToolsView(appContentEl);
+      renderToolsView(appContentEl, subRoute);
       break;
     case 'videos':
       renderVideosView(appContentEl);

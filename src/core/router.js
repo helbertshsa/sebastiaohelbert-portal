@@ -1,29 +1,39 @@
 /**
- * Roteador SPA por hash (#home, #ferramentas, #videos, #questoes, #ranking, #loja).
+ * Roteador SPA por hash (#home, #ferramentas, #ferramentas/<id>, #videos, #questoes, #ranking, #loja).
  */
 
 const ROUTE_TITLES = {
   home: 'Início',
-  ferramentas: 'Ferramentas Técnicas',
-  videos: 'Videoaulas',
+  ferramentas: 'Ferramentas',
+  videos: 'Vídeos',
   questoes: 'Simulado & Questões',
-  ranking: 'Ranking Semanal',
+  ranking: 'Ranking',
   loja: 'Loja & Plano PRO',
 };
 
 let currentRoute = 'home';
 let routeChangeHandler = null;
 
-export function getCurrentRoute() {
-  const raw = window.location.hash.replace(/^#\/?/, '').trim().toLowerCase();
-  const base = raw.split('?')[0];
-  return ROUTE_TITLES[base] ? base : 'home';
+export function getRouteInfo() {
+  const raw = window.location.hash.replace(/^#\/?/, '').trim();
+  const [pathPart] = raw.split('?');
+  const [baseRaw, subRaw] = (pathPart || '').split('/');
+  const base = (baseRaw || '').toLowerCase();
+  return {
+    route: ROUTE_TITLES[base] ? base : 'home',
+    subRoute: subRaw ? decodeURIComponent(subRaw) : null,
+  };
 }
 
-export function navigateTo(route) {
+export function getCurrentRoute() {
+  return getRouteInfo().route;
+}
+
+export function navigateTo(route, subRoute = null) {
   const target = ROUTE_TITLES[route] ? route : 'home';
-  if (window.location.hash !== `#${target}`) {
-    window.location.hash = `#${target}`;
+  const nextHash = subRoute ? `#${target}/${encodeURIComponent(subRoute)}` : `#${target}`;
+  if (window.location.hash !== nextHash) {
+    window.location.hash = nextHash;
   } else {
     handleRouteChange();
   }
@@ -36,15 +46,14 @@ export function initRouter(onRouteChange) {
 }
 
 export function handleRouteChange() {
-  currentRoute = getCurrentRoute();
+  const { route, subRoute } = getRouteInfo();
+  currentRoute = route;
 
-  // Atualiza título da topbar
   const titleEl = document.getElementById('page-title');
   if (titleEl) {
     titleEl.textContent = ROUTE_TITLES[currentRoute] || 'Início';
   }
 
-  // Atualiza estado ativo na sidebar e na barra inferior mobile
   document.querySelectorAll('[data-route]').forEach((el) => {
     const isActive = el.getAttribute('data-route') === currentRoute;
     el.classList.toggle('active', isActive);
@@ -55,11 +64,10 @@ export function handleRouteChange() {
     }
   });
 
-  // Fecha drawer mobile ao navegar
   closeMobileDrawer();
 
   if (typeof routeChangeHandler === 'function') {
-    routeChangeHandler(currentRoute);
+    routeChangeHandler(currentRoute, subRoute);
   }
 }
 
