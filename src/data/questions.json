@@ -4,30 +4,900 @@
     "categoryId": "matematica-aplicada",
     "difficulty": "Fácil",
     "points": 10,
-    "enunciado": "Uma resistência de 4,7 kΩ equivale a quantos Ohms (Ω)?",
+    "enunciado": "De acordo com o papel da matemática no mundo contemporâneo, ela é utilizada principalmente como:",
     "alternativas": [
-      "47 Ω",
-      "470 Ω",
-      "4.700 Ω",
-      "47.000 Ω"
+      "Um conjunto isolado de regras abstratas sem relação com o cotidiano.",
+      "Uma linguagem para a compreensão e a transformação da realidade.",
+      "Uma técnica restrita exclusivamente à contabilidade financeira.",
+      "Um método experimental baseado apenas em observação empírica."
     ],
-    "gabarito": 2,
-    "explicacao": "O prefixo quilo (k) representa 10³ (1.000). Portanto, 4,7 × 1.000 = 4.700 Ω."
+    "gabarito": 1,
+    "explicacao": "A matemática atua como linguagem para a compreensão e a transformação da realidade."
   },
   {
-    "id": "q-fis-01",
-    "categoryId": "fisica-aplicada",
+    "id": "q-mat-02",
+    "categoryId": "matematica-aplicada",
     "difficulty": "Fácil",
     "points": 10,
-    "enunciado": "Um equipamento de 2.000 W permanece ligado continuamente durante 3 horas. Qual é a energia elétrica consumida em kWh?",
+    "enunciado": "Quais áreas são explicitamente citadas como campos em que a matemática está presente?",
     "alternativas": [
-      "2 kWh",
-      "3 kWh",
-      "6 kWh",
-      "6.000 kWh"
+      "Literatura, direito, psicologia e história.",
+      "Música, artes plásticas, filosofia e sociologia.",
+      "Tecnologia, economia, engenharia e ciências naturais.",
+      "Medicina veterinária, gastronomia, pedagogia e geografia."
     ],
     "gabarito": 2,
-    "explicacao": "2.000 W equivalem a 2 kW. Multiplicando potência pelo tempo: E = 2 kW × 3 h = 6 kWh."
+    "explicacao": "O material destaca a presença da matemática em tecnologia, economia, engenharia e ciências naturais."
+  },
+  {
+    "id": "q-mat-03",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Para quais atividades fundamentais a matemática contribui?",
+    "alternativas": [
+      "Memorização de fórmulas, repetição mecânica e tradução literal.",
+      "Modelagem de fenômenos, análise de dados e tomada de decisões fundamentadas.",
+      "Substituição completa do raciocínio humano por cálculos manuais.",
+      "Eliminação de incertezas em sistemas exclusivamente subjetivos."
+    ],
+    "gabarito": 1,
+    "explicacao": "A matemática contribui para a modelagem de fenômenos, a análise de dados e a tomada de decisões fundamentadas."
+  },
+  {
+    "id": "q-mat-04",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Em uma sociedade marcada pelo uso constante de informações quantitativas, o domínio de conceitos matemáticos favorece:",
+    "alternativas": [
+      "Apenas a resolução de equações algébricas em provas acadêmicas.",
+      "A interpretação de situações do cotidiano e o desenvolvimento do pensamento lógico, crítico e estruturado.",
+      "O abandono da análise de cenários em favor de estimativas intuitivas.",
+      "A redução da capacidade crítica diante de problemas complexos."
+    ],
+    "gabarito": 1,
+    "explicacao": "O domínio de conceitos matemáticos favorece a interpretação do cotidiano e o pensamento lógico, crítico e estruturado."
+  },
+  {
+    "id": "q-mat-05",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "O pensamento lógico, crítico e estruturado desenvolvido pela matemática é necessário para:",
+    "alternativas": [
+      "Lidar com problemas e analisar diferentes cenários.",
+      "Evitar o uso de informações quantitativas no dia a dia.",
+      "Restringir a tomada de decisões a um único ponto de vista.",
+      "Substituir a interpretação de situações cotidianas por gráficos fixos."
+    ],
+    "gabarito": 0,
+    "explicacao": "Esse tipo de pensamento é necessário para lidar com problemas e analisar diferentes cenários."
+  },
+  {
+    "id": "q-mat-06",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Que tipo de situação as funções polinomiais podem ser utilizadas para representar?",
+    "alternativas": [
+      "Apenas oscilações que se repetem em intervalos regulares.",
+      "Situações de crescimento ou redução mais regulares.",
+      "Exclusivamente fenômenos com crescimento inicial intenso seguido de estabilização imediata.",
+      "Relações em que um elemento do domínio possui múltiplas imagens."
+    ],
+    "gabarito": 1,
+    "explicacao": "Funções polinomiais representam situações de crescimento ou redução mais regulares."
+  },
+  {
+    "id": "q-mat-07",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Em que tipo de fenômeno as funções exponenciais aparecem com maior frequência?",
+    "alternativas": [
+      "Fenômenos que apresentam crescimento acelerado.",
+      "Fenômenos estáticos sem variação ao longo do tempo.",
+      "Fenômenos periódicos que se repetem em ciclos idênticos.",
+      "Fenômenos lineares de redução constante e suave."
+    ],
+    "gabarito": 0,
+    "explicacao": "Funções exponenciais aparecem em fenômenos com crescimento acelerado."
+  },
+  {
+    "id": "q-mat-08",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual característica define as situações interpretadas pelas funções logarítmicas?",
+    "alternativas": [
+      "Crescimento cada vez mais acelerado e ilimitado desde o início.",
+      "Oscilações periódicas entre um valor máximo e um valor mínimo.",
+      "Crescimento que ocorre de forma mais lenta após um aumento inicial mais intenso.",
+      "Redução linear com taxa de variação negativa constante."
+    ],
+    "gabarito": 2,
+    "explicacao": "Funções logarítmicas interpretam situações em que o crescimento se torna mais lento após um aumento inicial mais intenso."
+  },
+  {
+    "id": "q-mat-09",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Um sistema apresenta resposta que cresce rapidamente nos primeiros instantes e depois passa a crescer de maneira bem mais lenta. Qual classe de função é mais adequada para interpretar esse cenário?",
+    "alternativas": [
+      "Função polinomial de grau 1.",
+      "Função exponencial.",
+      "Função logarítmica.",
+      "Função trigonométrica."
+    ],
+    "gabarito": 2,
+    "explicacao": "O crescimento rápido inicial seguido de desaceleração corresponde ao comportamento das funções logarítmicas."
+  },
+  {
+    "id": "q-mat-10",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Para que são utilizadas as funções trigonométricas?",
+    "alternativas": [
+      "Para modelar apenas retas verticais de equação x = c.",
+      "Para representar fenômenos periódicos e oscilações que se repetem em intervalos regulares.",
+      "Para descrever exclusivamente crescimentos populacionais acelerados.",
+      "Para calcular apenas raízes duplas de polinômios do segundo grau."
+    ],
+    "gabarito": 1,
+    "explicacao": "Funções trigonométricas modelam fenômenos periódicos e oscilações em intervalos regulares."
+  },
+  {
+    "id": "q-mat-11",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Sinais de corrente alternada que se repetem em ciclos idênticos ao longo do tempo são exemplos de oscilações em intervalos regulares. Qual classe de função representa esse comportamento?",
+    "alternativas": [
+      "Funções trigonométricas.",
+      "Funções logarítmicas.",
+      "Funções quadráticas com D < 0.",
+      "Funções polinomiais constantes."
+    ],
+    "gabarito": 0,
+    "explicacao": "Ciclos periódicos regulares são representados por funções trigonométricas."
+  },
+  {
+    "id": "q-mat-12",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Segundo a definição clássica de função (Iezzi, 2013), uma função é uma relação que associa:",
+    "alternativas": [
+      "Cada elemento de um conjunto a pelo menos dois elementos de outro conjunto.",
+      "Cada elemento de um conjunto a um único elemento de outro conjunto.",
+      "Apenas números positivos a números inteiros.",
+      "Variáveis independentes sem qualquer correspondência definida."
+    ],
+    "gabarito": 1,
+    "explicacao": "Na definição de função, cada elemento do domínio associa-se a um único elemento do contradomínio."
+  },
+  {
+    "id": "q-mat-13",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual é a consequência direta de associar cada elemento de um conjunto a um único elemento de outro conjunto na definição de função?",
+    "alternativas": [
+      "Garantir correspondência bem definida entre variáveis.",
+      "Impedir que a relação seja representada graficamente.",
+      "Tornar a função obrigatoriamente periódica.",
+      "Eliminar a necessidade de domínio e contradomínio."
+    ],
+    "gabarito": 0,
+    "explicacao": "A unicidade da imagem assegura correspondência bem definida entre as variáveis."
+  },
+  {
+    "id": "q-mat-14",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Assinale a associação correta entre classe de função e comportamento típico:",
+    "alternativas": [
+      "Polinomial -> crescimento acelerado; Exponencial -> oscilações periódicas.",
+      "Logarítmica -> crescimento acelerado; Trigonométrica -> crescimento lento após aumento inicial intenso.",
+      "Exponencial -> crescimento acelerado; Trigonométrica -> fenômenos periódicos e oscilações em intervalos regulares.",
+      "Trigonométrica -> crescimento ou redução mais regulares; Polinomial -> fenômenos periódicos."
+    ],
+    "gabarito": 2,
+    "explicacao": "Funções exponenciais associam-se a crescimento acelerado e trigonométricas a oscilações periódicas regulares."
+  },
+  {
+    "id": "q-mat-15",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Comparando funções polinomiais e exponenciais, é correto afirmar que:",
+    "alternativas": [
+      "Ambas representam exclusivamente oscilações periódicas.",
+      "As polinomiais representam crescimento ou redução mais regulares, enquanto as exponenciais aparecem em fenômenos de crescimento acelerado.",
+      "As exponenciais representam crescimento mais lento após aumento inicial intenso, e as polinomiais representam apenas retas paralelas.",
+      "Nenhuma das duas pode ser usada para modelar fenômenos reais."
+    ],
+    "gabarito": 1,
+    "explicacao": "Polinomiais descrevem variações mais regulares e exponenciais, crescimento acelerado."
+  },
+  {
+    "id": "q-mat-16",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Qual organização temática resume a trilha introdutória de nivelamento em funções?",
+    "alternativas": [
+      "Inicia na fórmula de Bhaskara e encerra na definição de reta vertical.",
+      "Apresenta o papel da matemática, percorre classes de funções aplicadas e formaliza o conceito geral de função.",
+      "Trata apenas de gráficos com escalas distintas nos eixos.",
+      "Aborda exclusivamente as coordenadas do vértice da parábola."
+    ],
+    "gabarito": 1,
+    "explicacao": "A introdução contextualiza a matemática, apresenta classes de funções e define função."
+  },
+  {
+    "id": "q-mat-17",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Na expressão f(x) = mx + b (com m e b constantes), o que representa geometricamente a constante b?",
+    "alternativas": [
+      "A inclinação da reta em relação ao eixo x.",
+      "O ponto de corte da reta com o eixo x.",
+      "O ponto de corte da reta com o eixo y, correspondendo a f(0) = b.",
+      "A razão entre a variação horizontal e a variação vertical."
+    ],
+    "gabarito": 2,
+    "explicacao": "Em f(0) = b, o gráfico intercepta o eixo y no ponto (0, b)."
+  },
+  {
+    "id": "q-mat-18",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Como é chamada a equação da reta escrita na forma y = mx + b?",
+    "alternativas": [
+      "Forma ponto-inclinação.",
+      "Forma inclinação-corte.",
+      "Forma quadrática fatorada.",
+      "Forma implícita vertical."
+    ],
+    "gabarito": 1,
+    "explicacao": "y = mx + b é a forma inclinação-corte (ou reduzida) da equação da reta."
+  },
+  {
+    "id": "q-mat-19",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Se uma função linear é dada por f(x) = 4x - 7, em qual ponto seu gráfico intersecta o eixo y?",
+    "alternativas": [
+      "(4, 0)",
+      "(0, 4)",
+      "(0, -7)",
+      "(-7, 0)"
+    ],
+    "gabarito": 2,
+    "explicacao": "Para x = 0, f(0) = -7, portanto o corte ocorre em (0, -7)."
+  },
+  {
+    "id": "q-mat-20",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Em um gráfico de função linear y = mx + b, o parâmetro b marcado sobre o eixo y indica:",
+    "alternativas": [
+      "O corte com o eixo y.",
+      "A variação horizontal Δx.",
+      "O vértice da parábola.",
+      "Uma raiz dupla da função."
+    ],
+    "gabarito": 0,
+    "explicacao": "O coeficiente linear b marca o ponto de interseção da reta com o eixo y."
+  },
+  {
+    "id": "q-mat-21",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Em um triângulo retângulo associado a dois pontos de uma reta com cotas y₁ e y₂, o cateto horizontal entre as abscissas corresponde a:",
+    "alternativas": [
+      "b",
+      "y₂ - y₁",
+      "Δx",
+      "m · b"
+    ],
+    "gabarito": 2,
+    "explicacao": "A variação horizontal entre dois pontos é Δx = x₂ - x₁."
+  },
+  {
+    "id": "q-mat-22",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "A inclinação m de uma reta não vertical é definida pela razão:",
+    "alternativas": [
+      "m = Δx / Δy = variação horizontal / variação vertical = avanço / elevação.",
+      "m = Δy / Δx = variação vertical / variação horizontal = elevação / avanço.",
+      "m = Δy · Δx = variação vertical · variação horizontal.",
+      "m = (y₁ + y₂) / (x₁ + x₂)."
+    ],
+    "gabarito": 1,
+    "explicacao": "Por definição, m = Δy / Δx, isto é, elevação dividida pelo avanço."
+  },
+  {
+    "id": "q-mat-23",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Se uma reta apresenta elevação de 12 unidades para um avanço de 4 unidades, sua inclinação m é:",
+    "alternativas": [
+      "1/3",
+      "3",
+      "8",
+      "48"
+    ],
+    "gabarito": 1,
+    "explicacao": "m = Δy / Δx = 12 / 4 = 3."
+  },
+  {
+    "id": "q-mat-24",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Ao calcular (y₂ - y₁) / (x₂ - x₁) para y = mx + b, o termo b desaparece porque:",
+    "alternativas": [
+      "b é sempre igual a zero em qualquer função linear.",
+      "Na subtração (mx₂ + b) - (mx₁ + b), os termos +b e -b se cancelam.",
+      "b é dividido por x₂ - x₁ e se torna igual a 1.",
+      "b passa a multiplicar (x₂ - x₁) no numerador."
+    ],
+    "gabarito": 1,
+    "explicacao": "(mx₂ + b) - (mx₁ + b) = m(x₂ - x₁), cancelando b."
+  },
+  {
+    "id": "q-mat-25",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual é a expressão final obtida ao simplificar ((mx₂ + b) - (mx₁ + b)) / (x₂ - x₁)?",
+    "alternativas": [
+      "b",
+      "m + b",
+      "m",
+      "x₂ - x₁"
+    ],
+    "gabarito": 2,
+    "explicacao": "Fatorando m no numerador e cancelando (x₂ - x₁), resta m."
+  },
+  {
+    "id": "q-mat-26",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual é a forma geral da equação de uma reta vertical?",
+    "alternativas": [
+      "y = c",
+      "x = c",
+      "y = mx + b",
+      "x + y = 0"
+    ],
+    "gabarito": 1,
+    "explicacao": "Uma reta vertical mantém abscissa constante, dada por x = c."
+  },
+  {
+    "id": "q-mat-27",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Por que, na prática, gráficos são frequentemente traçados com escalas diferentes nos eixos x e y?",
+    "alternativas": [
+      "Para alterar propositalmente a inclinação real da função linear.",
+      "Para manter os tamanhos desses gráficos dentro do razoável.",
+      "Para transformar funções exponenciais em retas verticais.",
+      "Para garantir que todas as retas pareçam perpendiculares."
+    ],
+    "gabarito": 1,
+    "explicacao": "Escalas distintas evitam figuras excessivamente largas ou altas, mantendo o tamanho manejável."
+  },
+  {
+    "id": "q-mat-28",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual distorção visual ocorre quando os eixos x e y usam escalas diferentes?",
+    "alternativas": [
+      "Os pontos de corte com o eixo y deixam de existir.",
+      "A equação muda de y = mx + b para x = c.",
+      "As retas não aparecem com sua verdadeira inclinação.",
+      "O discriminante D passa a ser negativo."
+    ],
+    "gabarito": 2,
+    "explicacao": "Escalas diferentes alteram a aparência geométrica dos ângulos, de modo que a reta não exibe sua inclinação real."
+  },
+  {
+    "id": "q-mat-29",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Duas retas não verticais de inclinações m₁ e m₂ são paralelas se, e somente se:",
+    "alternativas": [
+      "m₁ · m₂ = -1",
+      "m₁ = -1 / m₂",
+      "m₁ = m₂",
+      "m₁ + m₂ = 0"
+    ],
+    "gabarito": 2,
+    "explicacao": "Retas paralelas compartilham a mesma inclinação: m₁ = m₂."
+  },
+  {
+    "id": "q-mat-30",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Duas retas não verticais de inclinações m₁ e m₂ são perpendiculares se, e somente se:",
+    "alternativas": [
+      "m₁ = m₂",
+      "m₁ = -1 / m₂ (ou m₁ · m₂ = -1)",
+      "m₁ = 1 / m₂ (ou m₁ · m₂ = 1)",
+      "m₁ - m₂ = 1"
+    ],
+    "gabarito": 1,
+    "explicacao": "A perpendicularidade exige m₁ · m₂ = -1, isto é, m₁ = -1 / m₂."
+  },
+  {
+    "id": "q-mat-31",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Se uma reta r₁ tem inclinação m₁ = 2/5, quais são as inclinações de uma reta paralela (m_par) e de uma reta perpendicular (m_perp) a r₁, respectivamente?",
+    "alternativas": [
+      "m_par = 2/5 e m_perp = -5/2",
+      "m_par = -2/5 e m_perp = 5/2",
+      "m_par = 5/2 e m_perp = -2/5",
+      "m_par = 2/5 e m_perp = 5/2"
+    ],
+    "gabarito": 0,
+    "explicacao": "Paralela mantém m_par = 2/5; perpendicular tem m_perp = -1/(2/5) = -5/2."
+  },
+  {
+    "id": "q-mat-32",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "A reta que passa pelo ponto P = (a, b) com inclinação m tem equação na forma ponto-inclinação dada por:",
+    "alternativas": [
+      "y + b = m(x + a)",
+      "y - a = m(x - b)",
+      "y - b = m(x - a)",
+      "x - b = m(y - a)"
+    ],
+    "gabarito": 2,
+    "explicacao": "A forma ponto-inclinação é y - b = m(x - a)."
+  },
+  {
+    "id": "q-mat-33",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Qual é a equação da reta que passa por P = (3, -2) e tem inclinação m = 5?",
+    "alternativas": [
+      "y - 2 = 5(x + 3)",
+      "y + 2 = 5(x - 3)",
+      "y - 3 = 5(x + 2)",
+      "y + 3 = 5(x - 2)"
+    ],
+    "gabarito": 1,
+    "explicacao": "Substituindo em y - b = m(x - a): y - (-2) = 5(x - 3) => y + 2 = 5(x - 3)."
+  },
+  {
+    "id": "q-mat-34",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Qual é a inclinação m da reta que passa pelos pontos (2, 1) e (9, 5)?",
+    "alternativas": [
+      "7/4",
+      "4/7",
+      "6/11",
+      "3/7"
+    ],
+    "gabarito": 1,
+    "explicacao": "m = (5 - 1) / (9 - 2) = 4/7."
+  },
+  {
+    "id": "q-mat-35",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Utilizando o ponto (9, 5) e a inclinação m = 4/7, qual é a equação da reta na forma ponto-inclinação?",
+    "alternativas": [
+      "y - 9 = (4/7)(x - 5)",
+      "y + 5 = (4/7)(x + 9)",
+      "y - 5 = (4/7)(x - 9)",
+      "y - 1 = (7/4)(x - 2)"
+    ],
+    "gabarito": 2,
+    "explicacao": "Aplicando y - y₀ = m(x - x₀) em (9, 5), obtém-se y - 5 = (4/7)(x - 9)."
+  },
+  {
+    "id": "q-mat-36",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Para a mesma reta de inclinação m = 4/7, qual equação equivalente na forma ponto-inclinação é obtida ao usar o ponto (2, 1)?",
+    "alternativas": [
+      "y - 1 = (4/7)(x - 2)",
+      "y - 2 = (4/7)(x - 1)",
+      "y + 1 = (4/7)(x + 2)",
+      "y - 1 = (7/4)(x - 2)"
+    ],
+    "gabarito": 0,
+    "explicacao": "Substituindo (2, 1) e m = 4/7, resulta em y - 1 = (4/7)(x - 2)."
+  },
+  {
+    "id": "q-mat-37",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Em dois triângulos retângulos de tamanhos diferentes apoiados sobre uma mesma reta, o que ocorre com a razão Δy / Δx?",
+    "alternativas": [
+      "Ela aumenta à medida que o triângulo fica maior.",
+      "Ela é igual a zero no ponto em que a reta cruza o eixo y.",
+      "A razão Δy / Δx é a mesma em qualquer intervalo.",
+      "Ela depende exclusivamente da escala escolhida para o eixo x."
+    ],
+    "gabarito": 2,
+    "explicacao": "A taxa de variação Δy / Δx é constante ao longo de toda a reta."
+  },
+  {
+    "id": "q-mat-38",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Se em um intervalo de uma função linear Δx = 3 resulta em Δy = 6, qual será o valor de Δy em outro intervalo da mesma reta onde Δx = 5?",
+    "alternativas": [
+      "8",
+      "10",
+      "12",
+      "15"
+    ],
+    "gabarito": 1,
+    "explicacao": "m = 6/3 = 2; logo, para Δx = 5, Δy = 2 · 5 = 10."
+  },
+  {
+    "id": "q-mat-39",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Uma função quadrática é definida por f(x) = ax² + bx + c, com a, b e c constantes. Qual é a restrição obrigatória para o coeficiente a?",
+    "alternativas": [
+      "a > 0",
+      "a < 0",
+      "a ≠ 0",
+      "a = 1"
+    ],
+    "gabarito": 2,
+    "explicacao": "Para que o termo quadrático exista, é obrigatório que a ≠ 0."
+  },
+  {
+    "id": "q-mat-40",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Como é denominado o gráfico de uma função quadrática f(x)?",
+    "alternativas": [
+      "Reta vertical.",
+      "Hipérbole.",
+      "Parábola.",
+      "Senoide."
+    ],
+    "gabarito": 2,
+    "explicacao": "O gráfico de uma função quadrática é uma parábola."
+  },
+  {
+    "id": "q-mat-41",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Como o coeficiente dominante a determina a abertura (concavidade) da parábola?",
+    "alternativas": [
+      "Abre para cima se a < 0 e para baixo se a > 0.",
+      "Abre para cima se a > 0 e para baixo se a < 0.",
+      "Abre para cima se b > 0 e para baixo se b < 0.",
+      "Abre sempre para cima, independentemente do sinal de a."
+    ],
+    "gabarito": 1,
+    "explicacao": "A concavidade é voltada para cima quando a > 0 e para baixo quando a < 0."
+  },
+  {
+    "id": "q-mat-42",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Considere a função quadrática f(x) = -3x² + 6x - 1. Sua parábola:",
+    "alternativas": [
+      "Abre para cima, pois a = -3 < 0.",
+      "Abre para baixo, pois o coeficiente dominante a = -3 é negativo.",
+      "Abre para cima, pois b = 6 é positivo.",
+      "É uma reta inclinada para baixo."
+    ],
+    "gabarito": 1,
+    "explicacao": "Como a = -3 < 0, a parábola tem concavidade voltada para baixo."
+  },
+  {
+    "id": "q-mat-43",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual é a fórmula do discriminante D de uma função quadrática f(x) = ax² + bx + c?",
+    "alternativas": [
+      "D = b² + 4ac",
+      "D = b² - 4ac",
+      "D = 4ac - b²",
+      "D = -b ± √(4ac)"
+    ],
+    "gabarito": 1,
+    "explicacao": "O discriminante é dado por D = b² - 4ac."
+  },
+  {
+    "id": "q-mat-44",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Para f(x) = 2x² - 5x + 3, qual é o valor do discriminante D?",
+    "alternativas": [
+      "1",
+      "49",
+      "-1",
+      "19"
+    ],
+    "gabarito": 0,
+    "explicacao": "D = (-5)² - 4(2)(3) = 25 - 24 = 1."
+  },
+  {
+    "id": "q-mat-45",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "A fórmula quadrática (de Bhaskara) para as raízes de f(x) = ax² + bx + c em termos de D é:",
+    "alternativas": [
+      "(-b ± √D) / a",
+      "(b ± √D) / (2a)",
+      "(-b ± √D) / (2a)",
+      "(-b ± D) / (2a)"
+    ],
+    "gabarito": 2,
+    "explicacao": "As raízes são dadas por x = (-b ± √D) / (2a)."
+  },
+  {
+    "id": "q-mat-46",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "O que ocorre com as raízes reais de f(x) quando D > 0?",
+    "alternativas": [
+      "f(x) não tem raízes reais, pois √D é imaginário.",
+      "f(x) tem uma única raiz real (raiz dupla).",
+      "f(x) tem duas raízes reais.",
+      "A parábola não cruza nem toca o eixo x."
+    ],
+    "gabarito": 2,
+    "explicacao": "Quando D > 0, existem duas raízes reais distintas."
+  },
+  {
+    "id": "q-mat-47",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Quando D = 0, a função quadrática f(x):",
+    "alternativas": [
+      "Não possui raízes reais.",
+      "Possui uma raiz real (chamada de \"raiz dupla\").",
+      "Possui duas raízes reais distintas em lados opostos do eixo y.",
+      "Deixa de ser uma função quadrática."
+    ],
+    "gabarito": 1,
+    "explicacao": "Com D = 0, há uma única raiz real com multiplicidade dois (raiz dupla)."
+  },
+  {
+    "id": "q-mat-48",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "O que acontece quando D < 0?",
+    "alternativas": [
+      "√D é imaginário e f(x) não tem raízes reais.",
+      "f(x) possui duas raízes reais negativas.",
+      "f(x) possui uma raiz dupla na origem.",
+      "A parábola abre necessariamente para baixo."
+    ],
+    "gabarito": 0,
+    "explicacao": "Com D < 0, não há raízes reais no conjunto dos números reais."
+  },
+  {
+    "id": "q-mat-49",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Qual combinação de sinais de a e D corresponde a uma parábola que abre para cima e NÃO toca o eixo x?",
+    "alternativas": [
+      "a > 0 e D > 0",
+      "a > 0 e D = 0",
+      "a > 0 e D < 0",
+      "a < 0 e D > 0"
+    ],
+    "gabarito": 2,
+    "explicacao": "Concavidade para cima exige a > 0; ausência de interseção com o eixo x exige D < 0."
+  },
+  {
+    "id": "q-mat-50",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Uma parábola com abertura para baixo que cruza o eixo x em dois pontos satisfaz quais condições?",
+    "alternativas": [
+      "a > 0 e D > 0",
+      "a > 0 e D = 0",
+      "a > 0 e D < 0",
+      "a < 0 e D > 0"
+    ],
+    "gabarito": 3,
+    "explicacao": "Abertura para baixo indica a < 0 e dois zeros reais distintos indicam D > 0."
+  },
+  {
+    "id": "q-mat-51",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Quando f(x) = ax² + bx + c tem duas raízes reais r₁ e r₂, como f(x) pode ser fatorado?",
+    "alternativas": [
+      "f(x) = (x + r₁)(x + r₂)",
+      "f(x) = a(x - r₁)(x - r₂)",
+      "f(x) = a(x + r₁)(x + r₂)",
+      "f(x) = (x - r₁)/(x - r₂)"
+    ],
+    "gabarito": 1,
+    "explicacao": "A forma fatorada é f(x) = a(x - r₁)(x - r₂)."
+  },
+  {
+    "id": "q-mat-52",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Uma função quadrática com coeficiente dominante a = 3 possui raízes reais r₁ = 2 e r₂ = -5. Pela forma fatorada, ela pode ser escrita como:",
+    "alternativas": [
+      "f(x) = 3(x - 2)(x + 5)",
+      "f(x) = 3(x + 2)(x - 5)",
+      "f(x) = (x - 2)(x + 5)",
+      "f(x) = -3(x - 2)(x - 5)"
+    ],
+    "gabarito": 0,
+    "explicacao": "f(x) = 3(x - 2)(x - (-5)) = 3(x - 2)(x + 5)."
+  },
+  {
+    "id": "q-mat-53",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual é a fórmula para encontrar a coordenada x do vértice (x_v) de uma função quadrática?",
+    "alternativas": [
+      "x_v = b / (2a)",
+      "x_v = -b / (2a)",
+      "x_v = -b / a",
+      "x_v = -Δ / (4a)"
+    ],
+    "gabarito": 1,
+    "explicacao": "A abscissa do vértice é dada por x_v = -b / (2a)."
+  },
+  {
+    "id": "q-mat-54",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual é a fórmula para encontrar a coordenada y do vértice (y_v) de uma função quadrática em termos do discriminante?",
+    "alternativas": [
+      "y_v = Δ / (4a)",
+      "y_v = -Δ / (2a)",
+      "y_v = -Δ / (4a)",
+      "y_v = -b / (2a)"
+    ],
+    "gabarito": 2,
+    "explicacao": "A ordenada do vértice é y_v = -Δ / (4a)."
+  },
+  {
+    "id": "q-mat-55",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Para a função f(x) = x² - 6x + 5, quais são as coordenadas do vértice (x_v, y_v)?",
+    "alternativas": [
+      "(3, -4)",
+      "(-3, 4)",
+      "(6, -16)",
+      "(3, 4)"
+    ],
+    "gabarito": 0,
+    "explicacao": "x_v = 6/2 = 3; Δ = 36 - 20 = 16; y_v = -16/4 = -4, logo o vértice é (3, -4)."
+  },
+  {
+    "id": "q-mat-56",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Considere f(x) = -2x² + 8x - 6. Calculando o vértice e a concavidade, obtém-se:",
+    "alternativas": [
+      "Vértice em (2, 2) e parábola aberta para baixo.",
+      "Vértice em (-2, 2) e parábola aberta para cima.",
+      "Vértice em (2, -2) e parábola aberta para baixo.",
+      "Vértice em (4, 2) e parábola aberta para cima."
+    ],
+    "gabarito": 0,
+    "explicacao": "a = -2 < 0 (abre para baixo); x_v = -8 / (-4) = 2; Δ = 64 - 48 = 16; y_v = -16 / (-8) = 2."
+  },
+  {
+    "id": "q-mat-57",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Se uma função quadrática tem a > 0 e Δ = 0 (raiz dupla), qual será o valor de y_v pela fórmula y_v = -Δ / (4a)?",
+    "alternativas": [
+      "y_v > 0, acima do eixo x.",
+      "y_v < 0, abaixo do eixo x.",
+      "y_v = 0, exatamente sobre o eixo x.",
+      "y_v = -4a."
+    ],
+    "gabarito": 2,
+    "explicacao": "Com Δ = 0, y_v = 0, indicando que o vértice tangencia o eixo x."
+  },
+  {
+    "id": "q-mat-58",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Para uma parábola com a > 0 e nenhuma raiz real (Δ < 0), o que indica y_v = -Δ / (4a) sobre a posição do vértice?",
+    "alternativas": [
+      "Como Δ < 0 e a > 0, -Δ > 0, logo y_v > 0 (vértice acima do eixo x).",
+      "Como Δ < 0 e a > 0, y_v < 0 (vértice abaixo do eixo x).",
+      "y_v é igual a zero.",
+      "y_v é imaginário."
+    ],
+    "gabarito": 0,
+    "explicacao": "Se Δ < 0 e a > 0, então -Δ / (4a) > 0, mantendo a parábola inteiramente acima do eixo x."
+  },
+  {
+    "id": "q-mat-59",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Considere f(x) = x² - 4x + 4. Calculando seu discriminante D e suas raízes pela fórmula de Bhaskara, obtém-se:",
+    "alternativas": [
+      "D = 16 e duas raízes reais: 0 e 4.",
+      "D = 0 e uma raiz real dupla: x = 2.",
+      "D = -16 e nenhuma raiz real.",
+      "D = 8 e duas raízes reais: 2 ± √2."
+    ],
+    "gabarito": 1,
+    "explicacao": "D = (-4)² - 4(1)(4) = 0; x = 4/2 = 2 (raiz dupla)."
+  },
+  {
+    "id": "q-mat-60",
+    "categoryId": "matematica-aplicada",
+    "difficulty": "Difícil",
+    "points": 20,
+    "enunciado": "Comparando funções lineares e quadráticas, assinale a alternativa CORRETA:",
+    "alternativas": [
+      "A função linear f(x) = mx + b tem gráfico em parábola, enquanto a quadrática tem gráfico em reta vertical.",
+      "Duas retas são paralelas quando m₁·m₂ = -1, e a parábola abre para cima quando a < 0.",
+      "Na função linear y = mx + b, m é a inclinação Δy/Δx e b é o corte com o eixo y; na quadrática f(x) = ax² + bx + c (a ≠ 0), o x do vértice é x_v = -b/(2a).",
+      "O discriminante D = b² - 4ac é usado para verificar se duas retas são perpendiculares."
+    ],
+    "gabarito": 2,
+    "explicacao": "Reúne corretamente a forma inclinação-corte da reta e a fórmula da abscissa do vértice da parábola."
   },
   {
     "id": "q-ele-01",
@@ -58,5 +928,680 @@
     ],
     "gabarito": 2,
     "explicacao": "Em paralelo, Req = (10 × 10) / (10 + 10) = 5 Ω. Pela Lei de Ohm, I = V / Req = 12 / 5 = 2,4 A."
+  },
+  {
+    "id": "q-fis-01",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "De acordo com o texto apresentado no primeiro print, o processo responsável por causar faíscas elétricas é denominado:",
+    "alternativas": [
+      "Polarização magnética.",
+      "Eletrização ou carregamento.",
+      "Ionização térmica.",
+      "Indução eletromotriz."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 1: \"O processo que causa essas faíscas é chamado de eletrização ou carregamento.\""
+  },
+  {
+    "id": "q-fis-02",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Segundo o material, em que consiste fundamentalmente o processo de eletrização?",
+    "alternativas": [
+      "Na criação espontânea de prótons no interior dos núcleos atômicos.",
+      "Na destruição de nêutrons livres na superfície dos materiais.",
+      "Na transferência de partículas carregadas, chamadas de elétrons, dos átomos e moléculas.",
+      "Na conversão direta de massa em energia elétrica."
+    ],
+    "gabarito": 2,
+    "explicacao": "Print 1: \"A eletrização consiste na transferência de partículas carregadas, chamadas de elétrons, dos átomos e moléculas...\""
+  },
+  {
+    "id": "q-fis-03",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Quantos e quais são os tipos de carga elétrica encontrados na natureza, conforme descrito nos prints?",
+    "alternativas": [
+      "Três tipos: positivas, negativas e neutras.",
+      "Dois tipos: cargas positivas e cargas negativas.",
+      "Dois tipos: cargas estáticas e cargas dinâmicas.",
+      " Apenas um tipo: a carga elementar negativa do elétron."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 2: \"Os dois tipos de carga elétrica encontrados na natureza são cargas positivas e cargas negativas.\""
+  },
+  {
+    "id": "q-fis-04",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Por que os objetos ao nosso redor normalmente não parecem carregados?",
+    "alternativas": [
+      "Porque não possuem elétrons nem prótons em sua composição atômica.",
+      "Porque suas cargas elétricas são destruídas pela umidade do ar.",
+      "Porque são eletricamente neutros, contendo aproximadamente o mesmo número de cargas positivas e negativas, que praticamente se cancelam.",
+      "Porque todas as suas cargas ficam confinadas exclusivamente no estado líquido."
+    ],
+    "gabarito": 2,
+    "explicacao": "Prints 2 e 3: Os objetos são eletricamente neutros pois contêm aproximadamente o mesmo número de cargas positivas e negativas, que praticamente se cancelam."
+  },
+  {
+    "id": "q-fis-05",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Em que situação passamos a observar os efeitos da carga elétrica em um objeto?",
+    "alternativas": [
+      "Quando as cargas positivas e as negativas não se contrabalançam.",
+      "Apenas quando o objeto é aquecido acima de 100 °C.",
+      "Somente quando o número de nêutrons supera o de prótons.",
+      "Quando o objeto atinge o equilíbrio perfeito entre cargas positivas e negativas."
+    ],
+    "gabarito": 0,
+    "explicacao": "Print 3: \"Somente quando as cargas positivas e as negativas não se contrabalançam é que observamos os efeitos da carga elétrica.\""
+  },
+  {
+    "id": "q-fis-06",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Sobre a interação entre cargas elétricas, qual alternativa expressa corretamente a regra apresentada nos prints?",
+    "alternativas": [
+      "Cargas de mesmo sinal se atraem e cargas opostas se repelem.",
+      "Cargas de mesmo sinal se repelem e cargas opostas se atraem.",
+      "Cargas positivas atraem apenas cargas positivas; cargas negativas são inertes.",
+      "Cargas opostas se anulam mecanicamente sem exercer força entre si."
+    ],
+    "gabarito": 1,
+    "explicacao": "Prints 4 e 5: \"Cargas de mesmo sinal se repelem, cargas opostas se atraem.\""
+  },
+  {
+    "id": "q-fis-07",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Dois corpos A e B são colocados próximos um do outro. Sabe-se que A possui excesso de carga positiva e B possui excesso de carga negativa. Com base nos prints, o que ocorre entre eles?",
+    "alternativas": [
+      "Repulsão elétrica, pois ambos estão eletrizados.",
+      "Nenhuma interação elétrica, pois cargas de sinais diferentes se cancelam à distância.",
+      "Atração elétrica, pois cargas opostas se atraem.",
+      "Transferência imediata de prótons de A para B pelo vácuo."
+    ],
+    "gabarito": 2,
+    "explicacao": "Print 5: Como A é positivo e B é negativo, são cargas opostas, portanto se atraem."
+  },
+  {
+    "id": "q-fis-08",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Um corpo inicialmente neutro perde elétrons para outro corpo por meio de eletrização. Como ficam as cargas positivas e negativas no corpo que perdeu elétrons?",
+    "alternativas": [
+      "Continuam se contrabalançando exatamente, mantendo o corpo neutro.",
+      "Deixam de se contrabalançar, fazendo o corpo manifestar carga líquida positiva.",
+      "O corpo passa a ter apenas cargas negativas em seu núcleo.",
+      "Os prótons desaparecem para compensar a saída dos elétrons."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 3 e Print 22: Ao perder elétrons, as cargas positivas e negativas deixam de se contrabalançar (N_p ≠ N_e), resultando em carga líquida positiva."
+  },
+  {
+    "id": "q-fis-09",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual é a unidade de carga elétrica no Sistema Internacional (SI) apresentada nos prints?",
+    "alternativas": [
+      "Ampère (A).",
+      "Volt (V).",
+      "Coulomb (C).",
+      "Joule (J)."
+    ],
+    "gabarito": 2,
+    "explicacao": "Print 6: \"A unidade de carga elétrica é o coulomb (C).\""
+  },
+  {
+    "id": "q-fis-10",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual é a unidade de corrente elétrica no Sistema Internacional (SI) indicada nos prints?",
+    "alternativas": [
+      "Coulomb (C).",
+      "Ampère (A).",
+      "Segundo (s).",
+      "Ohm (Ω)."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 7: \"...de corrente do SI, o ampère (A)...\""
+  },
+  {
+    "id": "q-fis-11",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "A sigla MKSA reúne quatro unidades fundamentais. O que representa corretamente cada letra dessa sigla?",
+    "alternativas": [
+      "Metro (comprimento), Quilograma (massa), Segundo (tempo) e Ampère (corrente elétrica).",
+      "Milímetro (comprimento), Kelvin (temperatura), Segundo (tempo) e Ampère (carga).",
+      "Metro (comprimento), Quilowatt (potência), Siemens (condutância) e Ampère (corrente).",
+      "Massa (kg), Quilômetro (distância), Segundo (tempo) e Átomo (matéria)."
+    ],
+    "gabarito": 0,
+    "explicacao": "Print 8: M – Metro (comprimento), K – Quilograma (massa), S – Segundo (tempo), A – Ampere (corrente elétrica)."
+  },
+  {
+    "id": "q-fis-12",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "No sistema MKSA, a letra \"K\" refere-se a qual unidade fundamental e a qual grandeza física?",
+    "alternativas": [
+      "Kelvin (K) – temperatura termodinâmica.",
+      "Quilograma (kg) – massa.",
+      "Quilômetro (km) – comprimento.",
+      "Quilowatt (kW) – potência elétrica."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 8: K – Quilograma (kg): massa."
+  },
+  {
+    "id": "q-fis-13",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Como a unidade de carga elétrica (coulomb) é definida em termos das unidades fundamentais do sistema MKSA?",
+    "alternativas": [
+      "1 C = 1 A / s",
+      "1 C = 1 kg · m / s",
+      "1 C = 1 A · s",
+      "1 C = 1 m / A"
+    ],
+    "gabarito": 2,
+    "explicacao": "Print 9: \"A unidade de carga é definida como 1 C = 1 A s.\""
+  },
+  {
+    "id": "q-fis-14",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Se uma corrente elétrica constante de 1 A percorre um condutor durante 1 s, qual é a quantidade de carga elétrica que atravessa a seção do condutor?",
+    "alternativas": [
+      "1 C.",
+      "0,5 C.",
+      "1,6 × 10⁻¹⁹ C.",
+      "2 C."
+    ],
+    "gabarito": 0,
+    "explicacao": "Print 9: Pela definição 1 C = 1 A·s, uma corrente de 1 A durante 1 s corresponde a 1 C de carga."
+  },
+  {
+    "id": "q-fis-15",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual é o valor experimentalmente medido e aceito para a carga elementar \"e\" apresentado no Print 10 (com arredondamento usual de duas casas decimais)?",
+    "alternativas": [
+      "e = 9,11 × 10⁻³¹ C",
+      "e = 1,60 × 10⁻¹⁹ C",
+      "e = 6,02 × 10²³ C",
+      "e = 1,67 × 10⁻²⁷ C"
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 10: e = 1,602176487 (40) · 10⁻¹⁹ C, comumente arredondado para 1,60 × 10⁻¹⁹ C."
+  },
+  {
+    "id": "q-fis-16",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "No Print 10, o valor detalhado da carga elementar é expresso como:",
+    "alternativas": [
+      "1,602176487 (40) · 10⁻¹⁹ C",
+      "1,602176487 (40) · 10¹⁹ C",
+      "3,141592653 (10) · 10⁻¹⁹ C",
+      "8,854187817 (40) · 10⁻¹² C"
+    ],
+    "gabarito": 0,
+    "explicacao": "Print 10: Valor exato exibido no print: e = 1,602176487 (40) · 10⁻¹⁹ C."
+  },
+  {
+    "id": "q-fis-17",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "De acordo com o texto do Print 11, o que acontece com a carga elétrica nos processos físicos?",
+    "alternativas": [
+      "Ela é continuamente criada no interior dos átomos e destruída no espaço.",
+      "Ela não é criada nem destruída, e sim simplesmente movida de um objeto para outro.",
+      "Ela é convertida integralmente em prótons sempre que há atrito.",
+      "Ela desaparece quando dois corpos neutros são separados."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 11: \"A carga não é criada ou destruída, e sim simplesmente movida de um objeto para outro.\""
+  },
+  {
+    "id": "q-fis-18",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "O que estabelece o \"Princípio de conservação da carga\" destacado no Print 12?",
+    "alternativas": [
+      "A carga elétrica de qualquer objeto aberto ao ambiente permanece constante.",
+      "A carga elétrica total de um sistema isolado é conservada.",
+      "O número de elétrons livres em um condutor nunca pode mudar.",
+      "A carga positiva de um sistema é sempre maior que a carga negativa."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 12: \"Princípio de conservação da carga: A carga elétrica total de um sistema isolado é conservada.\""
+  },
+  {
+    "id": "q-fis-19",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Qual comparação importante é feita no Print 13 entre a conservação da carga e a conservação da massa?",
+    "alternativas": [
+      "Existe um princípio de conservação tanto para a carga quanto para a massa, pois ambas são independentes da energia.",
+      "Não existe princípio de conservação nem para a carga nem para a massa.",
+      "Existe um princípio de conservação para a carga, mas NÃO para a massa, pois massa e energia não são independentes uma da outra.",
+      "A massa é sempre conservada em sistemas isolados, enquanto a carga elétrica pode variar livremente."
+    ],
+    "gabarito": 2,
+    "explicacao": "Print 13: \"existe um princípio de conservação para a carga, mas não para a massa\", pois \"a massa e a energia não são independentes uma da outra\"."
+  },
+  {
+    "id": "q-fis-20",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "O que significa dizer que a carga elétrica é \"quantizada\"?",
+    "alternativas": [
+      "Que a carga elétrica pode assumir qualquer valor real contínuo.",
+      "Que a carga elétrica ocorre apenas em múltiplos inteiros de uma quantidade mínima.",
+      "Que a carga elétrica depende exclusivamente da temperatura do material.",
+      "Que a carga elétrica só existe em partículas de massa nula."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 14: \"A carga elétrica ocorre apenas em múltiplos inteiros de uma quantidade mínima. Isso é expresso dizendo-se que a carga é quantizada.\""
+  },
+  {
+    "id": "q-fis-21",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Sabendo que a carga é quantizada em múltiplos inteiros da carga elementar e ≈ 1,6 × 10⁻¹⁹ C, qual dos valores abaixo NÃO pode corresponder à carga elétrica líquida de um objeto isolado?",
+    "alternativas": [
+      "3,2 × 10⁻¹⁹ C",
+      "-4,8 × 10⁻¹⁹ C",
+      "2,4 × 10⁻¹⁹ C",
+      "8,0 × 10⁻¹⁹ C"
+    ],
+    "gabarito": 2,
+    "explicacao": "Print 14: Como 2,4 / 1,6 = 1,5 (não é inteiro), 2,4 × 10⁻¹⁹ C não é múltiplo inteiro de e ≈ 1,6 × 10⁻¹⁹ C. Os demais correspondem a +2e, -3e e +5e."
+  },
+  {
+    "id": "q-fis-22",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Um sistema isolado contém duas esferas metálicas: uma com carga +6 C e outra com carga -2 C. Após entrarem em contato e serem separadas novamente, dentro do mesmo sistema isolado, qual deve ser a soma das cargas das duas esferas?",
+    "alternativas": [
+      "+8 C",
+      "+4 C",
+      "-4 C",
+      "0 C"
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 12: Em um sistema isolado, a carga total é conservada: (+6 C) + (-2 C) = +4 C."
+  },
+  {
+    "id": "q-fis-23",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Como o elétron é descrito no Print 15 de acordo com a compreensão atual da física?",
+    "alternativas": [
+      "Como uma partícula composta por três quarks e com raio bem definido.",
+      "Como uma partícula fundamental sem subestrutura, considerada puntiforme e de raio nulo.",
+      "Como um aglomerado de glúons sem carga elétrica.",
+      "Como uma partícula divisível em subestruturas menores chamadas nêutrons."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 15: \"O elétron é uma partícula fundamental e não possui uma subestrutura: é considerado uma partícula puntiforme de raio nulo...\""
+  },
+  {
+    "id": "q-fis-24",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Que tipo de ferramenta é utilizada para investigar o interior dos prótons, segundo os prints?",
+    "alternativas": [
+      "Microscópios ópticos comuns.",
+      "Sondas de alta energia.",
+      "Balanças de torção eletrostática.",
+      "Ímãs permanentes de baixa intensidade."
+    ],
+    "gabarito": 1,
+    "explicacao": "Prints 15 e 16: \"...sondas de alta energia são usadas para investigar o interior dos prótons.\""
+  },
+  {
+    "id": "q-fis-25",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Do que é composto um próton e quais partículas mantêm seus constituintes unidos?",
+    "alternativas": [
+      "É composto por elétrons mantidos juntos por fótons.",
+      "É composto por partículas carregadas chamadas quarks, mantidos juntos por partículas sem carga elétrica chamadas glúons.",
+      "É composto por nêutrons mantidos juntos por pósitrons.",
+      "É composto por átomos mantidos juntos por elétrons de valência."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 16: \"Um próton é composto por partículas carregadas denominadas quarks, mantidos juntos por partículas desprovidas de carga elétrica chamadas de glúons.\""
+  },
+  {
+    "id": "q-fis-26",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Sobre a carga elétrica dos glúons, o texto afirma que eles são:",
+    "alternativas": [
+      "Partículas com carga +1e.",
+      "Partículas com carga -1e.",
+      "Partículas desprovidas de carga elétrica (neutras).",
+      "Partículas de carga fracionária ±2/3 e."
+    ],
+    "gabarito": 2,
+    "explicacao": "Print 16: Glúons são descritos como \"partículas desprovidas de carga elétrica\"."
+  },
+  {
+    "id": "q-fis-27",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Quais são os valores possíveis de carga elétrica dos quarks, em relação à carga de um elétron?",
+    "alternativas": [
+      "±1 ou ±2 vezes a carga de um elétron.",
+      "±1/2 ou ±3/2 vezes a carga de um elétron.",
+      "±1/3 ou ±2/3 vezes a carga de um elétron.",
+      "Apenas 0 ou +1 vez a carga de um elétron."
+    ],
+    "gabarito": 2,
+    "explicacao": "Prints 16 e 17: \"Os quarks possuem uma carga de ±1/3 ou ±2/3 vezes a carga de um elétron.\""
+  },
+  {
+    "id": "q-fis-28",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "O que os prints afirmam sobre a observação direta e existência independente dos quarks?",
+    "alternativas": [
+      "Podem ser isolados facilmente em laboratório e observados a olho nu.",
+      "Não podem existir independentemente e jamais foram observados diretamente.",
+      "Existem apenas fora dos núcleos atômicos, em forma livre.",
+      "São observados diretamente em qualquer processo de eletrização por atrito."
+    ],
+    "gabarito": 1,
+    "explicacao": "Prints 17 e 18: \"Essas partículas de carga elétrica fracionária não podem existir independentemente, e jamais foram observadas diretamente...\""
+  },
+  {
+    "id": "q-fis-29",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual é a constituição interna de um próton em termos de quarks?",
+    "alternativas": [
+      "Um quark up e dois quarks down.",
+      "Três quarks up.",
+      "Dois quarks up e um quark down.",
+      "Três quarks down."
+    ],
+    "gabarito": 2,
+    "explicacao": "Print 19: \"Um próton é constituído por dois quarks up [...] e por um quark down...\""
+  },
+  {
+    "id": "q-fis-30",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "No Print 19, quais são as cargas individuais atribuídas ao quark up (u) e ao quark down (d)?",
+    "alternativas": [
+      "up = +2/3 e; down = -1/3 e.",
+      "up = -2/3 e; down = +1/3 e.",
+      "up = +1/3 e; down = -2/3 e.",
+      "up = +1 e; down = -1 e."
+    ],
+    "gabarito": 0,
+    "explicacao": "Print 19: Cada quark up tem carga +2/3 e e o quark down tem carga -1/3 e."
+  },
+  {
+    "id": "q-fis-31",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Qual cálculo demonstra corretamente a carga resultante q_p de um próton a partir de seus quarks?",
+    "alternativas": [
+      "q_p = (1)(+2/3 e) + (2)(-1/3 e) = 0",
+      "q_p = (2)(+2/3 e) + (1)(-1/3 e) = +e",
+      "q_p = (2)(-1/3 e) + (1)(+2/3 e) = -e",
+      "q_p = (3)(+1/3 e) = +e"
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 19: q_p = (2)(+2/3 e) + (1)(-1/3 e) = +4/3 e - 1/3 e = +e."
+  },
+  {
+    "id": "q-fis-32",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Qual é a constituição interna de um nêutron em termos de quarks?",
+    "alternativas": [
+      "Dois quarks up (u) e um quark down (d).",
+      "Um quark up (u) e dois quarks down (d).",
+      "Dois quarks up (u) e dois quarks down (d).",
+      "Três quarks down (d)."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 20: \"(b) Um nêutron contém um quark up (u) e dois down (d).\""
+  },
+  {
+    "id": "q-fis-33",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Somando as cargas dos quarks que compõem um nêutron (1 quark up de +2/3 e e 2 quarks down de -1/3 e cada), obtém-se:",
+    "alternativas": [
+      "q_n = (+2/3 e) + 2(-1/3 e) = 0 (eletricamente neutro).",
+      "q_n = (+2/3 e) + 2(-1/3 e) = +e.",
+      "q_n = 2(+2/3 e) + (-1/3 e) = +4/3 e.",
+      "q_n = (-2/3 e) + 2(+1/3 e) = -e."
+    ],
+    "gabarito": 0,
+    "explicacao": "Prints 19 e 20: q_n = (1)(+2/3 e) + (2)(-1/3 e) = +2/3 e - 2/3 e = 0."
+  },
+  {
+    "id": "q-fis-34",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Assinale a alternativa que associa corretamente cada partícula à sua característica descrita nos prints:",
+    "alternativas": [
+      "Elétron: composto por quarks; Próton: sem subestrutura; Glúon: carga +e.",
+      "Elétron: puntiforme sem subestrutura; Próton: composto por 2 quarks up e 1 down; Glúon: sem carga elétrica.",
+      "Elétron: composto por glúons; Nêutron: carga +2/3 e; Quark: observado diretamente de forma isolada.",
+      "Nêutron: composto por 2 quarks up e 1 down; Próton: sem carga; Elétron: raio macroscópico."
+    ],
+    "gabarito": 1,
+    "explicacao": "Prints 15, 16 e 19: Elétron é puntiforme sem subestrutura; próton é composto por 2 up e 1 down; glúon não tem carga elétrica."
+  },
+  {
+    "id": "q-fis-35",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Segundo a Equação (1.5) mostrada no Print 21, como se expressa a carga q de qualquer objeto em função do número de prótons (N_p), do número de elétrons (N_e) e da carga elementar (e)?",
+    "alternativas": [
+      "q = e · (N_p + N_e)",
+      "q = e / (N_p - N_e)",
+      "q = e · (N_p - N_e)",
+      "q = (N_p · N_e) / e"
+    ],
+    "gabarito": 2,
+    "explicacao": "Print 21: Equação (1.5): q = e · (N_p - N_e)."
+  },
+  {
+    "id": "q-fis-36",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Na fórmula q = e · (N_p - N_e), o que representa a variável N_p e o que representa N_e?",
+    "alternativas": [
+      "N_p é o número de nêutrons e N_e é o número de elétrons.",
+      "N_p é o número de prótons e N_e é o número de elétrons que constituem o objeto.",
+      "N_p é a carga de um próton e N_e é a carga de um elétron.",
+      "N_p é o número de átomos e N_e é o número de moléculas."
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 21: N_p é o número dos prótons e N_e é o número de elétrons que constituem o objeto."
+  },
+  {
+    "id": "q-fis-37",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Quando dizemos que um objeto está \"eletrizado\", segundo a definição direta do Print 22?",
+    "alternativas": [
+      "Quando ele possui número diferente de prótons e elétrons.",
+      "Quando ele possui o mesmo número de prótons e nêutrons.",
+      "Quando ele não possui nenhum elétron em seus átomos.",
+      "Quando o número de nêutrons é maior que o de prótons."
+    ],
+    "gabarito": 0,
+    "explicacao": "Print 22: \"Quando possui número diferente de prótons e elétrons, dizemos que ele está eletrizado.\""
+  },
+  {
+    "id": "q-fis-38",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Fácil",
+    "points": 10,
+    "enunciado": "Se um objeto possui N_p = N_e na equação q = e · (N_p - N_e), qual é o valor de sua carga q e como esse objeto é classificado?",
+    "alternativas": [
+      "q = e; objeto eletrizado positivamente.",
+      "q = 0; objeto eletricamente neutro.",
+      "q = -e; objeto eletrizado negativamente.",
+      "q = 2e; objeto isolado."
+    ],
+    "gabarito": 1,
+    "explicacao": "Prints 3, 21 e 22: Se N_p = N_e, então N_p - N_e = 0 e q = 0 (objeto eletricamente neutro)."
+  },
+  {
+    "id": "q-fis-39",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Um corpo possui 5 × 10¹² prótons a mais do que elétrons (ou seja, N_p - N_e = 5 × 10¹²). Adotando e = 1,6 × 10⁻¹⁹ C, qual é a carga elétrica total q desse corpo?",
+    "alternativas": [
+      "+8,0 × 10⁻⁷ C",
+      "-8,0 × 10⁻⁷ C",
+      "+3,2 × 10⁻³¹ C",
+      "+8,0 × 10⁻³¹ C"
+    ],
+    "gabarito": 0,
+    "explicacao": "Print 21: q = (1,6 × 10⁻¹⁹ C) · (5 × 10¹²) = 8,0 × 10⁻⁷ C."
+  },
+  {
+    "id": "q-fis-40",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Um bastão inicialmente neutro ganha 2 × 10¹⁰ elétrons após ser atritado (passando a ter N_p - N_e = -2 × 10¹⁰). Considerando e = 1,6 × 10⁻¹⁹ C, qual é a carga elétrica adquirida pelo bastão?",
+    "alternativas": [
+      "+3,2 × 10⁻⁹ C",
+      "-3,2 × 10⁻⁹ C",
+      "-1,6 × 10⁻⁹ C",
+      "+1,25 × 10²⁹ C"
+    ],
+    "gabarito": 1,
+    "explicacao": "Print 21: q = (1,6 × 10⁻¹⁹ C) · (-2 × 10¹⁰) = -3,2 × 10⁻⁹ C."
+  },
+  {
+    "id": "q-fis-41",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Um objeto apresenta uma carga líquida negativa de q = -4,8 × 10⁻¹⁹ C. Considerando e = 1,6 × 10⁻¹⁹ C, qual é a relação entre o número de elétrons e o número de prótons nesse objeto?",
+    "alternativas": [
+      "Ele possui 3 prótons a mais que elétrons.",
+      "Ele possui 3 elétrons a mais que prótons.",
+      "Ele possui 4,8 elétrons a mais que prótons.",
+      "Ele possui exatamente o mesmo número de prótons e elétrons."
+    ],
+    "gabarito": 1,
+    "explicacao": "Prints 10 e 21: N_p - N_e = q / e = (-4,8 × 10⁻¹⁹) / (1,6 × 10⁻¹⁹) = -3, ou seja, N_e = N_p + 3 (3 elétrons a mais que prótons)."
+  },
+  {
+    "id": "q-fis-42",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Quantos elétrons em excesso (N_e - N_p) correspondem a uma carga elétrica de -1 C (adotando e ≈ 1,6 × 10⁻¹⁹ C)?",
+    "alternativas": [
+      "1,6 × 10¹⁹ elétrons.",
+      "6,25 × 10¹⁸ elétrons.",
+      "6,25 × 10⁻¹⁸ elétrons.",
+      "1,6 × 10⁻¹⁹ elétrons."
+    ],
+    "gabarito": 1,
+    "explicacao": "Prints 10 e 21: Para q = -1 C, N_e - N_p = 1 / (1,6 × 10⁻¹⁹) = 0,625 × 10¹⁹ = 6,25 × 10¹⁸ elétrons."
+  },
+  {
+    "id": "q-fis-43",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Quando um pente de plástico fica eletrizado negativamente após ser passado no cabelo seco, podemos afirmar, com base nos prints, que:",
+    "alternativas": [
+      "Foram criados novos elétrons no pente, violando a conservação da carga.",
+      "Houve transferência de elétrons para o pente, deixando-o com mais elétrons que prótons.",
+      "Os prótons do pente foram destruídos durante o atrito.",
+      "A carga total do sistema pente + cabelo deixou de ser conservada."
+    ],
+    "gabarito": 1,
+    "explicacao": "Prints 1, 11 e 22: A eletrização ocorre por transferência de elétrons (sem criar/destruir carga), deixando o pente com excesso de elétrons (N_e > N_p)."
+  },
+  {
+    "id": "q-fis-44",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Média",
+    "points": 15,
+    "enunciado": "Qual sequência apresenta, respectivamente, a unidade de carga elétrica no SI, sua equivalência no sistema MKSA e a ordem de grandeza da carga elementar em coulombs?",
+    "alternativas": [
+      "Ampère; 1 A = 1 C·s; 10⁻¹⁹ C.",
+      "Coulomb; 1 C = 1 A·s; 10⁻¹⁹ C.",
+      "Coulomb; 1 C = 1 kg·m/s; 10¹⁹ C.",
+      "Volt; 1 V = 1 A·s; 10⁻³¹ C."
+    ],
+    "gabarito": 1,
+    "explicacao": "Prints 6, 8, 9 e 10: A unidade de carga é o coulomb (C), definido como 1 C = 1 A·s no sistema MKSA, e e ≈ 1,60 × 10⁻¹⁹ C."
+  },
+  {
+    "id": "q-fis-45",
+    "categoryId": "fisica-aplicada",
+    "difficulty": "Difícil",
+    "points": 20,
+    "enunciado": "Por que a carga livre observada na natureza é sempre um múltiplo inteiro de e, mesmo existindo quarks com cargas fracionárias (±1/3 e e ±2/3 e)?",
+    "alternativas": [
+      "Porque os quarks se transformam em elétrons fora do núcleo.",
+      "Porque os quarks têm carga nula quando estão dentro de prótons e nêutrons.",
+      "Porque os quarks não podem existir independentemente (jamais foram observados isolados) e combinam-se no próton e no nêutron resultando em cargas inteiras (+e e 0).",
+      "Porque a quantização da carga só se aplica ao sistema MKSA e não às partículas subatômicas."
+    ],
+    "gabarito": 2,
+    "explicacao": "Prints 14, 17, 18, 19 e 20: Quarks não podem existir independentemente nem foram observados isolados; suas combinações no próton (+e) e no nêutron (0) geram cargas múltiplas inteiras de e."
   }
 ]
